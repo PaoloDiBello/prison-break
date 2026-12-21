@@ -17,7 +17,23 @@ U.S.-focused, with global comparisons. Data current as of **December 21, 2026**.
 
 No build step. No dependencies. No trackers. No network calls. Serve the folder with any static server and it runs. (The page scripts are ES modules, so a browser needs HTTP; a double-click on `index.html` will not load them.)
 
-**Contents:** [What this is](#what-this-is) · [Screenshots](#screenshots) · [The answer in five lines](#the-answer-in-five-lines) · [What you can do](#what-you-can-do-on-the-site) · [Facility Simulation and Backcast](#the-950k-question-facility-simulation--backcast) · [Global prison systems](#global-prison-systems-world-prison-brief-section-06) · [Run it](#run-it-locally) · [Project layout](#project-layout) · [Verify it](#verify-it) · [Sources](#sources) · [Limits](#limits) · [Rough edges and what comes next](#status-rough-edges-and-what-comes-next) · [Contributing and license](#contributing-license-and-citing)
+**Contents:** [Why I started this](#why-i-started-this) · [What this is](#what-this-is) · [Screenshots](#screenshots) · [The answer in five lines](#the-answer-in-five-lines) · [What you can do](#what-you-can-do-on-the-site) · [Facility Simulation and Backcast](#the-950k-question-facility-simulation--backcast) · [Global prison systems](#global-prison-systems-world-prison-brief-section-06) · [Run it](#run-it-locally) · [Project layout](#project-layout) · [Verify it](#verify-it) · [Sources](#sources) · [Limits](#limits) · [Rough edges and what comes next](#status-rough-edges-and-what-comes-next) · [Contributing and license](#contributing-license-and-citing)
+
+---
+
+## Why I started this
+
+> The working question: *Can AI help us get to a society with fewer prisoners and fewer prisons, where people are behaving well — and if so, what should we push on the AI front?*
+
+I started this project because that question gets two loud answers, and neither one is useful. One side promises that AI will fix the prison system. The other side says AI will only make prisons stronger. I wanted a third answer: a sourced one that puts a number on what AI can and cannot do.
+
+Three gaps made me build it:
+
+- **No one put a ceiling on AI.** Most "AI for good" lists stop at a list of ideas. They do not say how many people the direct AI tools could actually free. So this project starts bottom-up from the levers that exist and counts them. The answer — under 7% — is smaller than the hype and more useful than opinion.
+- **The argument needed to be playable, not only readable.** A static paper lets you nod or disagree. A board lets you argue with the math: drag the sliders, pick a target, see which policy step does the heavy lifting, and export the result with every assumption attached.
+- **The view from inside a prison was missing.** People who work in a prison see the bottlenecks, the paperwork, and the exits that fail every day. Too little of that knowledge reaches the public debate. This project treats an insider who works in a prison as its rarest asset, used safely: ground truth about the system, never names, case files, or surveillance.
+
+The test I set for everything is one question: **does it open an exit, or does it build a better cell?** That test sets what the project pushes (record clearance, education, reentry, public defense), what it pilots with care, and what it refuses outright (risk prediction, surveillance, autonomous liberty decisions).
 
 ---
 
