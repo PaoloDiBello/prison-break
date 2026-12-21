@@ -17,7 +17,7 @@ U.S.-focused, with global comparisons. Data current as of **December 21, 2026**.
 
 No build step. No dependencies. No trackers. No network calls. Serve the folder with any static server and it runs. (The page scripts are ES modules, so a browser needs HTTP; a double-click on `index.html` will not load them.)
 
-**Contents:** [What this is](#what-this-is) · [Screenshots](#screenshots) · [The answer in five lines](#the-answer-in-five-lines) · [What you can do](#what-you-can-do-on-the-site) · [Facility Simulation and Backcast](#the-950k-question-facility-simulation--backcast) · [Global prison systems](#global-prison-systems-world-prison-brief-section-06) · [Run it](#run-it-locally) · [Put it online](#put-it-online) · [Project layout](#project-layout) · [Verify it](#verify-it) · [Sources](#sources) · [Limits](#limits) · [Rough edges and what comes next](#status-rough-edges-and-what-comes-next) · [Contributing and license](#contributing-license-and-citing)
+**Contents:** [What this is](#what-this-is) · [Screenshots](#screenshots) · [The answer in five lines](#the-answer-in-five-lines) · [What you can do](#what-you-can-do-on-the-site) · [Facility Simulation and Backcast](#the-950k-question-facility-simulation--backcast) · [Global prison systems](#global-prison-systems-world-prison-brief-section-06) · [Run it](#run-it-locally) · [Project layout](#project-layout) · [Verify it](#verify-it) · [Sources](#sources) · [Limits](#limits) · [Rough edges and what comes next](#status-rough-edges-and-what-comes-next) · [Contributing and license](#contributing-license-and-citing)
 
 ---
 
@@ -150,18 +150,6 @@ python -m http.server 8000
 # then open http://localhost:8000/index.html (dossier) or /back-office.html
 # useful deep links: /index.html#global  /index.html#brief  /index.html?st=tx#systemsim  /index.html?wpb=norway#global
 ```
-
----
-
-## Put it online
-
-The repository includes a workflow for GitHub Pages at `.github/workflows/pages.yml`, plus a verification workflow at `.github/workflows/verify.yml` that runs on every push and pull request.
-
-1. Push this folder to the `main` branch of the repository.
-2. On GitHub, open **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
-3. Wait for the "Publish to GitHub Pages" workflow to finish. The site is at `https://paolodibello.github.io/prison-break/` (this repo) or `https://USERNAME.github.io/REPO-NAME/` (a fork).
-4. For a fork, update the **Live** line at the top of this README, the `og:image` and `og:url` values in `index.html`, and the credit URL in `LICENSE-CONTENT`.
-5. On GitHub, open **Settings → General → Social preview** and upload `assets/og-card.png` (already set as `og:image`).
 
 ---
 
