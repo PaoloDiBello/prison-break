@@ -27,5 +27,5 @@ jobs:
       - name: Audit static site integrity
         run: node scripts/audit.mjs
 
-      - name: Browser smoke check (Facility Simulation end to end)
-        run: node scripts/browser-smoke.mjs
+      - name: Browser smoke check (Facility Simulation + Backcast, atlas, global explorer)
+        run: node scripts/browser-smoke.mjs --verbose
