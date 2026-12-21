@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Back Office — Decarceration Case Builder | Prison Break</title>
+  <link rel="stylesheet" href="assets/back-office.css">
+</head>
+<body>
+
+  <svg class="bo-sprite" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7"/><path d="M7 3v4a1 1 0 0 0 1 1h7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/></symbol>
+  </svg>
+
+
+  <div class="bo-shell">
+    <header class="bo-header">
+      <a class="bo-brand" href="index.html" aria-label="Prison Break — back to dossier">
+        <span class="bo-brand-mark" aria-hidden="true"></span>
+        <span class="bo-brand-name">Prison Break</span>
+        <span class="bo-brand-sub">Back office · case builder</span>
+      </a>
+      <div class="bo-header-actions">
+        <button class="bo-btn bo-btn-ghost" id="boPrintBtn" title="Print one-page memo">
+          <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-print"></use></svg>
+          Print memo
+        </button>
+        <a href="index.html" class="bo-btn bo-btn-line bo-header-back" title="Back to dossier">
+          <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+          Dossier
+        </a>
+      </div>
+    </header>
+
+    <main class="bo-main">
+
+      <!-- View switcher -->
+      <nav class="bo-switch" aria-label="Back office views">
+        <button type="button" class="bo-switch-btn is-active" data-view="case" aria-pressed="true">Build the case</button>
+        <button type="button" class="bo-switch-btn" data-view="tracker" aria-pressed="false">Weekly tracker</button>
+      </nav>
+
+      <!-- Hero: what this does -->
+      <section class="bo-intro">
+        <p class="bo-kicker">Case builder · adoption case for decarceration</p>
+        <h1>Build a funded, trackable plan to shrink confinement in your jurisdiction.</h1>
+        <p class="bo-deck">Pick your jurisdiction. See your baseline. Choose evidence-ranked levers. Build a package with costs and people-freed. Export a one-page memo for the budget meeting. Then track whether it's working.</p>
+      </section>
+
+      <!-- ===== VIEW 1: CASE BUILDER ===== -->
+      <section class="bo-view" id="bo-view-case">
+
+        <!-- Step 1: Jurisdiction & baseline -->
+        <section class="bo-step" id="bo-step-baseline">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">1</span>
+            <div>
+              <h2>Set your baseline</h2>
+              <p>Your jurisdiction's confinement numbers. Start from PPI state data, then adjust.</p>
+            </div>
+          </div>
+          <div class="bo-card">
+            <div class="bo-fields">
+              <div class="bo-field bo-field-full">
+                <label class="bo-label" for="boJurisdiction">Jurisdiction</label>
+                <select class="bo-input" id="boJurisdiction"></select>
+                <p class="bo-hint" id="boJurisHint">State confined totals from PPI, Punishment Beyond Prisons 2026. Replace with your own county or facility numbers if you have them.</p>
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="boPlace">Place name</label>
+                <input class="bo-input" id="boPlace" type="text" autocomplete="off">
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="boConfined">People confined</label>
+                <input class="bo-input" id="boConfined" type="number" min="0" step="100">
+                <p class="bo-hint">Total people confined in your jurisdiction on a typical day.</p>
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="boAdmissions">Admissions / year</label>
+                <input class="bo-input" id="boAdmissions" type="number" min="0" step="100">
+                <p class="bo-hint">People booked into custody each year.</p>
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="boBedCost">Cost per bed-year ($)</label>
+                <input class="bo-input" id="boBedCost" type="number" min="0" step="1000">
+                <p class="bo-hint">What one confined person costs per year. Default: ~$61,000 (national indicative average).</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Step 2: Policy levers -->
+        <section class="bo-step" id="bo-step-levers">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">2</span>
+            <div>
+              <h2>Pick your levers</h2>
+              <p>Evidence-ranked interventions. Each card shows people freed per year and cost per year for your jurisdiction. Fund the ones you can afford.</p>
+            </div>
+          </div>
+          <div class="bo-presets" id="boPresets" role="group" aria-label="Quick packages"></div>
+          <div class="bo-lever-grid" id="boLevers"></div>
+        </section>
+
+        <!-- Step 3: Package & memo -->
+        <section class="bo-step" id="bo-step-package">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">3</span>
+            <div>
+              <h2>Your package</h2>
+              <p>Combined effect of your selected levers, with costs and target tracking.</p>
+            </div>
+          </div>
+          <div class="bo-card bo-package-card">
+            <div class="bo-package-grid">
+              <div class="bo-pkg-stat">
+                <span class="bo-pkg-label">People freed / year</span>
+                <span class="bo-pkg-value bo-pkg-freed" id="boPkgFreed">—</span>
+              </div>
+              <div class="bo-pkg-stat">
+                <span class="bo-pkg-label">Cost / year</span>
+                <span class="bo-pkg-value bo-pkg-cost" id="boPkgCost">—</span>
+              </div>
+              <div class="bo-pkg-stat">
+                <span class="bo-pkg-label">Bed cost avoided / year</span>
+                <span class="bo-pkg-value bo-pkg-saved" id="boPkgSaved">—</span>
+              </div>
+              <div class="bo-pkg-stat">
+                <span class="bo-pkg-label">Net after package cost</span>
+                <span class="bo-pkg-value bo-pkg-net" id="boPkgNet">—</span>
+              </div>
+            </div>
+            <div class="bo-target-row">
+              <label class="bo-label" for="boTargetFreed">Target: people freed / year</label>
+              <input class="bo-input" id="boTargetFreed" type="number" min="0" step="100">
+              <p class="bo-hint" id="boTargetStatus">Set a target to see progress.</p>
+            </div>
+            <div class="bo-btn-row" style="margin-top:20px">
+              <button class="bo-btn bo-btn-primary" id="boPrintBtn2" title="Print one-page memo">
+                <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-print"></use></svg>
+                Print one-page memo
+              </button>
+              <button class="bo-btn bo-btn-ghost" id="boCopyMemoBtn" title="Copy memo text">
+                <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-copy"></use></svg>
+                Copy memo
+              </button>
+            </div>
+          </div>
+        </section>
+
+      </section>
+
+      <!-- ===== VIEW 2: WEEKLY TRACKER ===== -->
+      <section class="bo-view" id="bo-view-tracker" style="display:none">
+        <section class="bo-step" id="bo-step-tracker-setup">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">1</span>
+            <div>
+              <h2>Set up your facility tracker</h2>
+              <p>After the money is approved. Enter daily numbers. The tracker compares the last 7 saved days with your targets and tells you whether you're on track.</p>
+            </div>
+          </div>
+          <div class="bo-card bo-track-card">
+            <div class="bo-subhead">
+              <h3>Facility</h3>
+              <p>Pick the facility type and enter your starting count.</p>
+            </div>
+            <div class="bo-facility-selector">
+              <button type="button" class="bo-facility-btn active" data-facility="jail">Local Jail</button>
+              <button type="button" class="bo-facility-btn" data-facility="prison">State Prison</button>
+              <button type="button" class="bo-facility-btn" data-facility="school">School / Diversion</button>
+              <button type="button" class="bo-facility-btn" data-facility="reentry">Reentry Program</button>
+            </div>
+            <div class="bo-fields" style="margin-top:16px">
+              <div class="bo-field">
+                <label class="bo-label" for="trackName">Facility name</label>
+                <input class="bo-input" id="trackName" type="text" autocomplete="off" maxlength="80" placeholder="e.g. County Jail, North Wing">
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="trackStartPop">People confined before day 1</label>
+                <input class="bo-input" id="trackStartPop" type="number" min="0" step="1" inputmode="numeric" placeholder="Your own count">
+              </div>
+            </div>
+            <h4 class="bo-minihead">Your weekly targets</h4>
+            <div class="bo-targets">
+              <div class="bo-field">
+                <label class="bo-label" for="trackTAdmissions">Admissions, max / week</label>
+                <input class="bo-input" id="trackTAdmissions" type="number" min="0" step="1" inputmode="numeric" placeholder="people / week">
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="trackTReleases">Releases, min / week</label>
+                <input class="bo-input" id="trackTReleases" type="number" min="0" step="1" inputmode="numeric" placeholder="people / week">
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="trackTReturns">Returns rate, max</label>
+                <input class="bo-input" id="trackTReturns" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="% of releases">
+              </div>
+              <div class="bo-field">
+                <label class="bo-label" for="trackTCompletion">Program completion, min</label>
+                <input class="bo-input" id="trackTCompletion" type="number" min="0" max="100" step="1" inputmode="numeric" placeholder="% of new enrollees">
+              </div>
+            </div>
+            <div class="bo-btn-row">
+              <button type="button" class="bo-btn bo-btn-primary" id="trackSetupBtn">
+                <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-save"></use></svg>
+                Save setup
+              </button>
+              <span class="bo-hint" id="trackSetupNote">Targets are yours. A common starting point is your own last 3 months.</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="bo-step" id="bo-step-tracker-entry">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">2</span>
+            <div>
+              <h2>Enter one day's numbers</h2>
+              <p>Save once per day. A second save on the same date replaces that day. Data stays in this browser only.</p>
+            </div>
+          </div>
+          <div class="bo-card bo-track-card">
+            <div class="bo-tracker-entry">
+              <div class="bo-entry-row">
+                <label class="bo-entry-label" for="trackDate">Day</label>
+                <input class="bo-input" id="trackDate" type="date">
+                <span class="bo-entry-unit">date of the count</span>
+              </div>
+              <div class="bo-entry-row">
+                <label class="bo-entry-label" for="trackAdmissions">Admissions</label>
+                <input class="bo-input" id="trackAdmissions" type="number" min="0" step="1" inputmode="numeric" placeholder="0">
+                <span class="bo-entry-unit">people entering</span>
+              </div>
+              <div class="bo-entry-row">
+                <label class="bo-entry-label" for="trackReleases">Releases</label>
+                <input class="bo-input" id="trackReleases" type="number" min="0" step="1" inputmode="numeric" placeholder="0">
+                <span class="bo-entry-unit">people leaving</span>
+              </div>
+              <div class="bo-entry-row">
+                <label class="bo-entry-label" for="trackReturns">Returns</label>
+                <input class="bo-input" id="trackReturns" type="number" min="0" step="1" inputmode="numeric" placeholder="0">
+                <span class="bo-entry-unit">people coming back</span>
+              </div>
+              <div class="bo-entry-row">
+                <label class="bo-entry-label" for="trackPrograms">Newly enrolled</label>
+                <input class="bo-input" id="trackPrograms" type="number" min="0" step="1" inputmode="numeric" placeholder="0">
+                <span class="bo-entry-unit">started a program</span>
+              </div>
+              <div class="bo-entry-row">
+                <label class="bo-entry-label" for="trackCompletions">Completed</label>
+                <input class="bo-input" id="trackCompletions" type="number" min="0" step="1" inputmode="numeric" placeholder="0">
+                <span class="bo-entry-unit">finished a program</span>
+              </div>
+            </div>
+            <button type="button" class="bo-btn bo-btn-primary" id="trackSaveBtn">
+              <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-save"></use></svg>
+              Save this day
+            </button>
+          </div>
+        </section>
+
+        <section class="bo-step" id="bo-step-tracker-results">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">3</span>
+            <div>
+              <h2>This week at a glance</h2>
+              <p>Last 7 saved days for this facility type. The check starts when 7 days are saved.</p>
+            </div>
+          </div>
+          <div class="bo-card bo-track-card">
+            <div class="bo-kpi-grid">
+              <div class="bo-kpi-card">
+                <span class="bo-kpi-label">People confined</span>
+                <span class="bo-kpi-value" id="kpiPopulation">—</span>
+              </div>
+              <div class="bo-kpi-card">
+                <span class="bo-kpi-label">Net change</span>
+                <span class="bo-kpi-value bo-kpi-net" id="kpiNetChange">—</span>
+              </div>
+              <div class="bo-kpi-card">
+                <span class="bo-kpi-label">Returns rate</span>
+                <span class="bo-kpi-value" id="kpiReturnsRate">—</span>
+              </div>
+              <div class="bo-kpi-card">
+                <span class="bo-kpi-label">Program completion</span>
+                <span class="bo-kpi-value" id="kpiCompletionRate">—</span>
+              </div>
+              <div class="bo-kpi-card">
+                <span class="bo-kpi-label">Status</span>
+                <span class="bo-kpi-status neutral" id="kpiStatus">—</span>
+              </div>
+            </div>
+            <p class="bo-kpi-note" id="kpiStatusDetail"></p>
+            <div class="bo-chart" id="trackChart"></div>
+          </div>
+        </section>
+
+        <section class="bo-step" id="bo-step-tracker-history">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">4</span>
+            <div>
+              <h2>Saved days</h2>
+              <p>The last 14 saved days. Net = admissions + returns − releases.</p>
+            </div>
+          </div>
+          <div class="bo-card bo-track-card">
+            <div class="bo-table-scroll">
+              <table class="bo-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Day</th>
+                    <th scope="col" class="num">Admissions</th>
+                    <th scope="col" class="num">Releases</th>
+                    <th scope="col" class="num">Returns</th>
+                    <th scope="col" class="num">Enrolled</th>
+                    <th scope="col" class="num">Completed</th>
+                    <th scope="col" class="num">Net</th>
+                    <th scope="col"><span class="sr-only">Remove</span></th>
+                  </tr>
+                </thead>
+                <tbody id="trackHistoryBody"></tbody>
+              </table>
+            </div>
+            <div class="bo-btn-row">
+              <button type="button" class="bo-btn bo-btn-ghost bo-btn-sm" id="trackCopyBtn" title="Copy week report">
+                <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-copy"></use></svg>
+                Copy week report
+              </button>
+              <button type="button" class="bo-btn bo-btn-ghost bo-btn-sm" id="trackExportBtn" title="Export CSV">
+                <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-download"></use></svg>
+                Export CSV
+              </button>
+              <button type="button" class="bo-btn bo-btn-ghost bo-btn-sm" id="trackClearBtn" title="Clear this facility's days">
+                <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-trash"></use></svg>
+                Clear days
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="bo-step" id="bo-step-tracker-actions">
+          <div class="bo-step-head">
+            <span class="bo-step-num" aria-hidden="true">5</span>
+            <div>
+              <h2>What to do next</h2>
+              <p>Suggestions from the numbers you saved and the targets you set.</p>
+            </div>
+          </div>
+          <div class="bo-card bo-track-card">
+            <div id="trackChecklist"></div>
+            <p class="bo-note">Red line: count people and flows, not names. Do not use this tracker to score, rank, or punish people.</p>
+          </div>
+        </section>
+
+      </section>
+
+    </main>
+
+    <!-- Memo print overlay -->
+    <div class="bo-memo-overlay" id="boMemoOverlay" hidden aria-hidden="true">
+      <button class="bo-memo-close" id="boMemoClose" title="Close memo">
+        <svg class="bo-ico" width="16" height="16" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+      <article class="bo-memo" id="boMemo" aria-label="Decision memo"></article>
+    </div>
+
+    <footer class="bo-footer">
+      <div>
+        <p><b>Prison Break · Back Office</b> — adoption case builder for the dossier's evidence portfolio.</p>
+        <p>Scenario arithmetic from stated assumptions, not a forecast. Nothing here is legal advice.</p>
+      </div>
+      <a href="index.html">Open the dossier →</a>
+    </footer>
+  </div>
+
+  <div class="bo-toast" id="boToast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/data.js"></script>
+  <script type="module" src="assets/bo-main.js"></script>
+</body>
+</html>

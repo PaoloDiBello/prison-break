@@ -1,0 +1,1511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>Prison Break — AI won't empty the prisons by itself. It could unlock the doors.</title>
+  <meta name="description" content="A sourced, interactive dossier on how AI can shrink the prison population: play the Facility Simulation, backcast a target, test the 20-year future, and build a one-page brief.">
+  <meta name="theme-color" content="#0b1015">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prison Break — AI won't empty the prisons by itself. It could unlock the doors.">
+  <meta property="og:description" content="A sourced, interactive dossier on how AI can shrink the prison population: play the Facility Simulation, backcast a target, test the 20-year future, and build a one-page brief.">
+  <meta property="og:url" content="https://paolodibello.github.io/prison-break/">
+  <meta property="og:image" content="https://paolodibello.github.io/prison-break/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/brief.css">
+  <link rel="stylesheet" href="assets/hero.css">
+</head>
+<body class="dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#top" aria-label="Prison Break — back to top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Prison Break</span>
+        <span class="brand-sub">AI &amp; decarceration</span>
+      </a>
+      <div class="nav-tools">
+        <span class="nav-current" aria-hidden="true"><b>Section</b><span id="navCurrent">The goal</span></span>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open sections menu">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true">
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </span>
+        </button>
+      </div>
+      <div class="nav-scrim" id="navScrim" hidden></div>
+      <nav class="site-nav" id="siteNav" aria-label="Sections">
+        <div class="nav-head">
+          <span class="nav-head-title">All sections</span>
+          <label class="nav-search">
+            <input id="navSearch" type="search" placeholder="Find a section…" autocomplete="off" spellcheck="false" aria-label="Find a section">
+          </label>
+          <button class="nav-close" id="navClose" type="button" aria-label="Close sections menu">&times;</button>
+        </div>
+        <div class="nav-grid">
+          <div class="nav-group">
+            <span class="nav-group-label">Start here</span>
+            <a href="#top"><span class="nav-num" aria-hidden="true">→</span><span class="nav-text"><span class="nav-title">The goal</span><span class="nav-desc">Free 699,083 people</span></span></a>
+            <a href="#findings"><span class="nav-num" aria-hidden="true">01</span><span class="nav-text"><span class="nav-title">60-second version</span><span class="nav-desc">The whole case on one screen</span></span></a>
+            <a href="#systemsim"><span class="nav-num" aria-hidden="true">02</span><span class="nav-text"><span class="nav-title">Facility Simulation</span><span class="nav-desc">National, state &amp; 50-state atlas</span></span></a>
+            <a href="#brief"><span class="nav-num" aria-hidden="true">D</span><span class="nav-text"><span class="nav-title">Make the brief</span><span class="nav-desc">One page for your audience</span></span></a>
+            <a href="#sources"><span class="nav-num" aria-hidden="true">20</span><span class="nav-text"><span class="nav-title">Sources &amp; documents</span><span class="nav-desc">Every claim, linked</span></span></a>
+          </div>
+          <div class="nav-group">
+            <span class="nav-group-label">The problem</span>
+            <a href="#numbers"><span class="nav-num" aria-hidden="true">04</span><span class="nav-text"><span class="nav-title">Numbers</span><span class="nav-desc">What we’re dealing with</span></span></a>
+            <a href="#system"><span class="nav-num" aria-hidden="true">05</span><span class="nav-text"><span class="nav-title">Why it’s hard</span><span class="nav-desc">A wicked problem, not a bug</span></span></a>
+            <a href="#global"><span class="nav-num" aria-hidden="true">06</span><span class="nav-text"><span class="nav-title">Global at scale</span><span class="nav-desc">Where the U.S. fits</span></span></a>
+            <a href="#international"><span class="nav-num" aria-hidden="true">07</span><span class="nav-text"><span class="nav-title">International</span><span class="nav-desc">What works, what backfires</span></span></a>
+            <a href="#rootcauses"><span class="nav-num" aria-hidden="true">08</span><span class="nav-text"><span class="nav-title">Root causes</span><span class="nav-desc">Why people enter and return</span></span></a>
+            <a href="#prevention"><span class="nav-num" aria-hidden="true">09</span><span class="nav-text"><span class="nav-title">Prevention</span><span class="nav-desc">Stop harm before the cell</span></span></a>
+            <a href="#results"><span class="nav-num" aria-hidden="true">10</span><span class="nav-text"><span class="nav-title">Results</span><span class="nav-desc">Proof that prevention works</span></span></a>
+            <a href="#equity"><span class="nav-num" aria-hidden="true">11</span><span class="nav-text"><span class="nav-title">Equity &amp; disparity</span><span class="nav-desc">Who gets locked up</span></span></a>
+          </div>
+          <div class="nav-group">
+            <span class="nav-group-label">Model &amp; solutions</span>
+            <a href="#mentalmodel"><span class="nav-num" aria-hidden="true">03</span><span class="nav-text"><span class="nav-title">Mental model</span><span class="nav-desc">How to solve the problem</span></span></a>
+            <a href="#portfolio"><span class="nav-num" aria-hidden="true">12</span><span class="nav-text"><span class="nav-title">The AI portfolio</span><span class="nav-desc">Push, pilot, or refuse</span></span></a>
+            <a href="#journey"><span class="nav-num" aria-hidden="true">C</span><span class="nav-text"><span class="nav-title">Human scale</span><span class="nav-desc">One person’s journey</span></span></a>
+            <a href="#model"><span class="nav-num" aria-hidden="true">13</span><span class="nav-text"><span class="nav-title">Impact model</span><span class="nav-desc">Move the levers yourself</span></span></a>
+            <a href="#fieldkit"><span class="nav-num" aria-hidden="true">16</span><span class="nav-text"><span class="nav-title">Field kit</span><span class="nav-desc">What you can do this week</span></span></a>
+            <a href="back-office.html"><span class="nav-num nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg></span><span class="nav-text"><span class="nav-title">Back Office</span><span class="nav-desc">Turn the dossier into a costed case</span></span></a>
+          </div>
+          <div class="nav-group">
+            <span class="nav-group-label">Looking ahead</span>
+            <a href="#predictions"><span class="nav-num" aria-hidden="true">14</span><span class="nav-text"><span class="nav-title">Predictions</span><span class="nav-desc">What happens next</span></span></a>
+            <a href="#roadmap"><span class="nav-num" aria-hidden="true">15</span><span class="nav-text"><span class="nav-title">Roadmap</span><span class="nav-desc">A 12-month plan</span></span></a>
+            <a href="#future"><span class="nav-num" aria-hidden="true">17</span><span class="nav-text"><span class="nav-title">Beyond the model</span><span class="nav-desc">Breakthroughs and economics</span></span></a>
+            <a href="#future-dynamic"><span class="nav-num" aria-hidden="true">18</span><span class="nav-text"><span class="nav-title">Future dynamics</span><span class="nav-desc">The future, plainly</span></span></a>
+          </div>
+        </div>
+        <p class="nav-empty" id="navEmpty" hidden>No section matches that word.</p>
+      </nav>
+    </div>
+    <div class="progress-bar" aria-hidden="true"><span id="scrollProgress"></span></div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO: THE GOAL IN ONE SCREEN ============ -->
+    <section class="hero" aria-labelledby="cover-title">
+      <div class="wrap">
+        <div class="hero-top">
+          <span><b>Prison Break</b> <span class="sep">/</span> A sourced plan to cut mass incarceration</span>
+          <span>U.S. focus <span class="sep">/</span> Updated <span id="coverUpdated">December 21, 2026</span></span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker">The goal, in one screen</p>
+            <h1 id="cover-title">Free <em id="heroGoalPeople">699,083</em> people.</h1>
+            <p class="hero-deck">One in three people now locked up would be free. <strong id="heroGoalMoney">$42.6B</strong> a year would not go to cages. Policy opens the door. AI makes the exits work.</p>
+
+            <div class="hero-bars" role="img" aria-label="People freed: AI alone compared with policy reform plus AI. AI alone tops out under 7 percent.">
+              <div class="hb-row">
+                <div class="hb-head"><span class="hb-label">AI alone, full power</span><span class="hb-val" id="heroValAi">129,083</span></div>
+                <div class="hb-track"><span class="hb-fill hb-ai" id="heroBarAi"></span></div>
+              </div>
+              <div class="hb-row">
+                <div class="hb-head"><span class="hb-label">Policy reform + AI <small>the goal, 2035</small></span><span class="hb-val" id="heroValGoal">699,083</span></div>
+                <div class="hb-track"><span class="hb-fill hb-goal" id="heroBarGoal"></span></div>
+              </div>
+              <p class="hb-note">Both bars share one scale: 0 to 1,900,000 people. AI alone tops out under 7%.</p>
+            </div>
+
+            <div class="hero-cta">
+              <a class="btn btn-bright" href="#findings">See the proof</a>
+              <a class="btn btn-line" href="#systemsim">Play the Facility Simulation</a>
+              <a class="btn btn-line" href="#brief">Make a one-page brief</a>
+            </div>
+            <p class="hero-cta-note">Facility Simulation: national 950K board, any of the 50 states and D.C., or the <a href="#fsAtlas">50-state opportunity atlas</a></p>
+          </div>
+
+          <div class="hero-stage">
+            <div class="hero-stage-head">
+              <div class="hs-title">
+                <span class="hs-kicker">Watch it happen</span>
+                <strong id="heroScenarioTitle">Today</strong>
+              </div>
+              <button type="button" class="hero-play" id="heroPlay">Pause</button>
+            </div>
+
+            <div class="hero-canvas-wrap">
+              <span class="hero-label hero-label-free">Free</span>
+              <span class="hero-label hero-label-wall">Confined</span>
+              <canvas id="heroWall" width="780" height="420" role="img" aria-label="Animated dot wall: 1,900 dots, each 1,000 people. Dots leave the wall as people are freed."></canvas>
+            </div>
+
+            <div class="hero-readout" aria-live="polite">
+              <div class="hr-cell"><span class="hr-label">Still locked up</span><span class="hr-num" id="heroConfined">1,900,000</span></div>
+              <div class="hr-cell freed"><span class="hr-label">People freed</span><span class="hr-num" id="heroFreed">0</span></div>
+              <div class="hr-cell money"><span class="hr-label">Freed each year</span><span class="hr-num" id="heroMoney">$0</span></div>
+            </div>
+
+            <div class="hero-steps" id="heroSteps" role="group" aria-label="Choose a scenario"></div>
+            <p class="hero-note" id="heroNote">Nearly 2 million people are locked up in the U.S. today.</p>
+            <p class="hero-fineprint">1 dot = 1,000 people · Scenario arithmetic from stated assumptions, not a forecast</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 FINDINGS ============ -->
+    <section id="findings" class="section" aria-labelledby="findings-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">01</span><p class="kicker">The 60-second version</p></div>
+          <h2 id="findings-title">If you only read one screen, read this one.</h2>
+          <p class="section-lede">The premise behind the question — fewer prisoners, fewer prisons, people behaving well — is the right destination. These four findings describe the road and the speed limit.</p>
+        </header>
+
+        <div class="finding-grid">
+          <article class="finding">
+            <span class="finding-num">01</span>
+            <h3>The premise is half-right.</h3>
+            <p>Crime is the lowest since 1960 — yet nearly <strong>2 million</strong> people are confined. State prisons added back <strong>56,000</strong> people since 2022, and immigration detention grew <strong>58%</strong> in a single year.</p>
+            <a class="src-link" href="https://www.prisonpolicy.org/reports/pie2026.html" target="_blank" rel="noopener">PPI, Whole Pie 2026<span class="sr-only"> (opens in new tab)</span></a>
+          </article>
+          <article class="finding accent-red">
+            <span class="finding-num">02</span>
+            <h3>AI alone tops out under 7%.</h3>
+            <p>Even at full reach and full effect, the four direct AI levers we can count move roughly <strong>17,000–129,000 people</strong> out of confinement — 1% to 7%. Anyone promising AI will empty the prisons is selling something.</p>
+            <a class="internal-link" href="#model">See the arithmetic ↓</a>
+          </article>
+          <article class="finding accent-teal">
+            <span class="finding-num">03</span>
+            <h3>Policy carries the weight. AI makes it stick.</h3>
+            <p>Reform + AI moves <strong>≈289,000 people (−15%)</strong>. A ten-year transform moves <strong>≈699,000 (−37%)</strong>. AI’s direct share is about a fifth — but record clearance, defense capacity, reentry and oversight are what make the policy hold.</p>
+            <a class="internal-link" href="#model">Test the scenarios ↓</a>
+          </article>
+          <article class="finding accent-amber">
+            <span class="finding-num">04</span>
+            <h3>Push exits. Refuse surveillance.</h3>
+            <p><strong>8 initiatives</strong> to push now. <strong>5 careful pilots.</strong> <strong>8 red lines</strong> — from “future criminal” prediction to AI-driven discipline. Judge every tool by one question: does it open an exit, or just build a better cell?</p>
+            <a class="internal-link" href="#portfolio">Browse the portfolio ↓</a>
+          </article>
+        </div>
+
+        <div class="three-sentences">
+          <p class="ts-label">If you read nothing else</p>
+          <p><strong>1.</strong> Incarceration is mostly a paperwork-and-poverty problem before it is a crime problem. <strong>2.</strong> AI is brilliant at paperwork and dangerous at judgment. <strong>3.</strong> Judge every tool by one test: does it open exits from confinement without building a smarter, more permanent surveillance system?</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 FACILITY SIMULATION ============ -->
+    <section id="systemsim" class="section alt systemsim-section" aria-labelledby="systemsim-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">02</span><p class="kicker" id="systemsimKicker">The 950K question &middot; play the system</p></div>
+          <h2 id="systemsim-title">The Facility Simulation: can you get 1.9 million down to 950,000?</h2>
+          <p class="section-lede" id="systemsimLede">Ten years, eight solutions, one board. Pick the <strong>United States</strong> or your <strong>state</strong>, then move the levers to watch admissions, releases, and returns change the confined population - or switch to <strong>Backcast</strong> and pick a target to see what policy package it would take. <strong>Goal: free half - 950,000 people nationally.</strong></p>
+        </header>
+
+        <div class="fs-app" id="fsApp">
+          <div class="fs-scope">
+            <div class="fs-scope-bar">
+              <div class="fs-scope-picker">
+                <label class="fs-scope-label" for="fsScopeSelect">Choose a jurisdiction</label>
+                <select id="fsScopeSelect" class="fs-scope-select" aria-describedby="fsScopeHelp"></select>
+              </div>
+              <p class="fs-scope-help" id="fsScopeHelp">National board or any state and D.C. State boards use PPI's 2026 state confinement data, scaled from the same 10-year engine.</p>
+            </div>
+            <div class="fs-scope-brief" id="fsScopeBrief"></div>
+          </div>
+
+          <div class="fs-modebar">
+            <div class="fs-tabs" role="tablist" aria-label="Facility Simulation mode">
+              <button type="button" class="fs-tab-btn active" id="fsTabSimulate" role="tab" aria-selected="true" aria-controls="fsPanelSimulate" tabindex="0" data-fs-mode="simulate">Simulate forward</button>
+              <button type="button" class="fs-tab-btn" id="fsTabBackcast" role="tab" aria-selected="false" aria-controls="fsPanelBackcast" tabindex="-1" data-fs-mode="backcast">Backcast a target</button>
+            </div>
+            <p class="fs-mode-note" id="fsModeNote">Starting point: 1,900,000 confined today. Goal: 950,000 by year 10.</p>
+          </div>
+
+          <!-- SIMULATE PANEL -->
+          <div class="fs-panel" id="fsPanelSimulate" role="tabpanel" aria-labelledby="fsTabSimulate" tabindex="0">
+            <div class="fs-hud">
+              <div class="fs-hud-card fs-hud-primary">
+                <span class="fs-hud-label">Confined in year 10</span>
+                <span class="fs-hud-value" id="fsConfined">1,900,000</span>
+                <span class="fs-hud-sub" id="fsConfinedSub">No change from today</span>
+              </div>
+              <div class="fs-hud-card">
+                <span class="fs-hud-label">People freed</span>
+                <span class="fs-hud-value" id="fsFreed">0</span>
+                <span class="fs-hud-sub" id="fsFreedSub">0.0% of today's 1,900,000</span>
+              </div>
+              <div class="fs-hud-card">
+                <span class="fs-hud-label">Indicative savings</span>
+                <span class="fs-hud-value fs-hud-money" id="fsMoney">$0</span>
+                <span class="fs-hud-sub">per year - gross average, not net of costs</span>
+              </div>
+              <div class="fs-hud-card fs-hud-goal">
+                <span class="fs-hud-label" id="fsGoalLabel">Goal progress: free 950,000</span>
+                <span class="fs-hud-value" id="fsGoalPct">0%</span>
+                <div class="fs-goal-bar" role="progressbar" aria-label="Progress toward freeing 950,000 people" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="fsGoalBar"><span id="fsGoalFill" style="width:0%"></span></div>
+                <span class="fs-hud-sub" id="fsGoalText">950,000 people from the goal</span>
+              </div>
+            </div>
+
+            <div class="fs-flow-row" aria-label="Annual flows at year 10">
+              <div class="fs-flow-col">
+                <span class="fs-flow-label">New admissions / yr</span>
+                <span class="fs-flow-value" id="fsFlowInflow">456,000</span>
+              </div>
+              <div class="fs-flow-col">
+                <span class="fs-flow-label">Releases / yr</span>
+                <span class="fs-flow-value" id="fsFlowOutflow">760,000</span>
+              </div>
+              <div class="fs-flow-col">
+                <span class="fs-flow-label">Returns / yr</span>
+                <span class="fs-flow-value" id="fsFlowReturns">304,000</span>
+              </div>
+              <div class="fs-flow-col">
+                <span class="fs-flow-label">Net change / yr</span>
+                <span class="fs-flow-value fs-flow-net" id="fsFlowNet">0</span>
+              </div>
+              <div class="fs-flow-col">
+                <span class="fs-flow-label">Recidivism</span>
+                <span class="fs-flow-value" id="fsFlowRecid">40.0%</span>
+              </div>
+            </div>
+
+            <div class="fs-board">
+              <div class="fs-facility-panel panel">
+                <div class="fs-panel-head">
+                  <div>
+                    <h3 id="fsFacilityTitle">Facility: 190 cells, 10,000 people each</h3>
+                    <p class="fs-panel-sub" id="fsFacilitySub">Wings A-T hold today's 1,900,000 people. Cells open and empty as the year-10 population falls.</p>
+                  </div>
+                  <span class="fs-badge" id="fsFacilityBadge">1,900,000 confined</span>
+                </div>
+                <div class="fs-facility-visual" id="fsFacilityVisual" role="img" aria-label="Facility diagram: 190 cells, each holding 10,000 people."></div>
+                <div class="fs-facility-foot" aria-hidden="true">
+                  <span><strong id="fsFacilityConfined">1,900,000</strong> confined</span>
+                  <span class="fs-dot-sep">&middot;</span>
+                  <span class="fs-facility-freed"><strong id="fsFacilityFreed">0</strong> freed</span>
+                  <span class="fs-dot-sep">&middot;</span>
+                  <span><strong id="fsScore">0</strong> / 190 cells freed</span>
+                </div>
+                <div class="fs-solved-banner" id="fsSolvedBanner" hidden>
+                  <strong>Goal cleared.</strong>
+                  <span id="fsSolvedText">The year-10 population is below 950,000.</span>
+                </div>
+              </div>
+
+              <div class="fs-control-panel panel">
+                <div class="fs-panel-head">
+                  <div>
+                    <h3>Controls</h3>
+                    <p class="fs-panel-sub">Pick a starting package or set adoption from 0% to 100% for each solution. Effects are full-adoption estimates from the stated assumptions.</p>
+                  </div>
+                </div>
+                <div class="fs-preset-grid" id="fsPresetGrid" role="group" aria-label="Preset packages"></div>
+                <div class="fs-categories" id="fsCategories"></div>
+              </div>
+            </div>
+
+            <div class="fs-below-grid">
+              <div class="panel fs-timeline-panel">
+                <div class="fs-panel-head">
+                  <div>
+                    <h3>10-year population path</h3>
+                    <p class="fs-panel-sub" id="fsTimelineSub">Confined population, year 0 to year 10. The dashed amber line is the 950,000 goal.</p>
+                  </div>
+                  <span class="fs-timeline-status" id="fsTimelineStatus">Not solved in 10 years</span>
+                </div>
+                <div class="fs-timeline-chart" id="fsTimelineChart" role="img" aria-label="Line chart of confined population by year from year 0 to year 10"></div>
+                <div class="fs-timeline-legend" aria-hidden="true">
+                  <span><i class="fs-legend-line"></i> Confined population</span>
+                  <span><i class="fs-legend-goal"></i> <span id="fsLegendGoal">Goal (950,000)</span></span>
+                </div>
+              </div>
+
+              <div class="panel fs-readout-panel">
+                <div class="fs-panel-head">
+                  <div>
+                    <h3>Read the board</h3>
+                    <p class="fs-panel-sub">What your current mix does, in plain words.</p>
+                  </div>
+                </div>
+                <div class="fs-message" id="fsMessage" aria-live="polite"></div>
+                <div class="fs-compare" id="fsCompare"></div>
+                <div class="fs-share-row">
+                  <button type="button" class="btn btn-primary small" id="fsCopyLink">Copy link to this scenario</button>
+                  <button type="button" class="btn btn-ghost small" id="fsDownloadMemo">Download decision memo</button>
+                  <button type="button" class="btn btn-ghost small" id="fsDownloadMemoMd">Markdown</button>
+                </div>
+                <p class="fs-share-status" id="fsShareStatus" role="status" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <details class="fs-math" id="fsMath">
+              <summary>Show the math</summary>
+              <div class="fs-math-body" id="fsMathBody"></div>
+            </details>
+          </div>
+
+          <!-- BACKCAST PANEL -->
+          <div class="fs-panel" id="fsPanelBackcast" role="tabpanel" aria-labelledby="fsTabBackcast" tabindex="0" hidden>
+            <div class="panel fs-backcast-panel">
+              <div class="fs-panel-head">
+                <div>
+                  <h3>Backcast: what would it take?</h3>
+                  <p class="fs-panel-sub" id="fsBackcastExplainer">Set a year-10 target. Backcast holds AI-enabled levers at full adoption, keeps post-labor economics where it sits on your board, and asks how much uniform policy adoption gets there.</p>
+                </div>
+              </div>
+
+              <div class="fs-backcast-control">
+                <div class="fs-backcast-label-row">
+                  <label for="fsTargetSlider">Year-10 target population</label>
+                  <output for="fsTargetSlider" id="fsTargetOut" class="fs-backcast-target">950,000</output>
+                </div>
+                <input type="range" id="fsTargetSlider" class="fs-target-input" min="700000" max="1900000" step="10000" value="950000" aria-describedby="fsBackcastHint">
+                <div class="fs-backcast-scale" aria-hidden="true"><span id="fsBcScaleMin">700,000</span><span id="fsBcScaleMid">1,300,000</span><span id="fsBcScaleMax">1,900,000</span></div>
+                <p class="fs-backcast-hint" id="fsBackcastHint">AI-enabled levers held at 100% (record clearance, AI tutoring). Post-labor economics fixed at <strong id="fsBcPostLabor">0%</strong> from your board. Surveillance AI stays refused.<span id="fsBcScopeNote"></span></p>
+              </div>
+
+              <div class="fs-backcast-result" id="fsBackcastResult" aria-live="polite"></div>
+
+              <div class="fs-backcast-actions">
+                <button type="button" class="btn btn-primary" id="fsApplyBackcast">Apply this policy package</button>
+                <span class="fs-backcast-status" id="fsBackcastStatus" role="status" aria-live="polite"></span>
+              </div>
+              <p class="fs-backcast-foot">The search tests integer policy adoption from 0% to 100% on the same 10-year Facility engine. "Uniform" means every policy lever gets the same adoption percentage - a planning shortcut, not a claim that all five levers are equally easy.</p>
+            </div>
+
+            <details class="fs-math" id="fsBackcastMathDetails">
+              <summary>Show the Backcast math</summary>
+              <div class="fs-math-body" id="fsBackcastMath"></div>
+            </details>
+          </div>
+
+          <details class="fs-math fs-math-model" id="fsModelNote">
+            <summary>How this model works - and what it does not model</summary>
+            <div class="fs-math-body">
+              <p>Each year some people enter the system (<strong>new admissions</strong>), some finish their stay and leave (<strong>releases</strong>), and some of those released come back (<strong>returns</strong>). The board runs that loop year by year for ten years. Sliders are <strong>percent adoption</strong>: at 100%, a lever delivers its full stated effect. Inflow levers cut admissions; post-labor economics cuts the remaining inflow baseline; sentencing reform raises the release rate; tutoring and reentry lower the share of releases who return.</p>
+              <ul class="fs-eq-list">
+                <li><code>releases = confined / 2.5 x release multiplier</code> (sentencing reform adds up to +12%)</li>
+                <li><code>returns = releases x recidivism rate x (1 - recidivism reduction)</code></li>
+                <li><code>next year = max(0, confined + adjusted admissions + returns - releases)</code></li>
+                <li><code>adjusted admissions = <span id="fsNoteInflowEq">456,000</span> x (1 - inflow cut) x (1 - baseline cut)</code></li>
+                <li><code>savings per year = (people freed / 10,000) x $0.6B</code>, about $61,000 per person-year</li>
+              </ul>
+              <p><strong>Baseline assumptions:</strong> <span id="fsNoteStock">1,900,000</span> confined (<span id="fsNoteSource">PPI, Whole Pie 2026</span>); <span id="fsNoteInflow">456,000</span> new admissions a year, calibrated so the all-off board holds flat at <span id="fsNoteStock2">1,900,000</span>; 2.5-year average stay; 40% of releases return. <span id="fsNoteScale">Savings use the system average cost per person-year (about $61,000), not a marginal cost, and not net of program costs.</span> These are stated assumptions for scenario arithmetic.</p>
+              <p><strong>What this does not model:</strong> individual people, sentence lengths, offense types, racial disparities, policing, or whether a released person stays free for life. It is a population-level stock-flow board - directional, not predictive. Savings use the system average cost per person-year, not a marginal cost, and are not net of program costs. Not legal advice.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- ============ 50-STATE OPPORTUNITY ATLAS ============ -->
+        <div class="fs-atlas" id="fsAtlas">
+          <header class="fs-atlas-head">
+            <div class="fs-atlas-head-copy">
+              <p class="fs-atlas-kicker">The 50-state opportunity atlas</p>
+              <h3 id="fsAtlasTitle">Where the people are - and what half would mean</h3>
+              <p class="fs-atlas-lede">Every jurisdiction PPI covers, in one view. The map is a schematic tile grid, not to scale. Click a state to load its Facility board. All figures scale PPI's 2026 state appendix through the same national engine; state-specific stays, return rates, and costs are not modeled.</p>
+            </div>
+            <div class="fs-atlas-actions">
+              <button type="button" class="btn btn-line" id="fsAtlasCsv">Download state data (CSV)</button>
+              <span class="fs-atlas-status" id="fsAtlasStatus" role="status" aria-live="polite"></span>
+            </div>
+          </header>
+
+          <div class="fs-atlas-controls">
+            <div class="fs-atlas-control">
+              <label for="fsAtlasMetric">Color the tiles by</label>
+              <select id="fsAtlasMetric">
+                <option value="confined">People confined</option>
+                <option value="freed">People freed at half goal</option>
+                <option value="rate">Confinement rate per 100,000</option>
+                <option value="control">People under correctional control</option>
+                <option value="controlrate">Under-control rate per 100,000</option>
+              </select>
+            </div>
+            <div class="fs-atlas-control">
+              <label for="fsAtlasSort">Sort the table</label>
+              <select id="fsAtlasSort">
+                <option value="confined-desc">Confined: high to low</option>
+                <option value="confined-asc">Confined: low to high</option>
+                <option value="name-asc">State name: A to Z</option>
+                <option value="rate-desc">Confinement rate: high to low</option>
+                <option value="freed-desc">People freed at half goal: high to low</option>
+                <option value="savings-desc">Savings at half goal: high to low</option>
+                <option value="transform-asc">Transform gap: closest to goal first</option>
+                <option value="maxyear-asc">Max solved: earliest year first</option>
+                <option value="backcast-asc">Backcast adoption: lowest first</option>
+                <option value="control-desc">Under control: high to low</option>
+                <option value="controlrate-desc">Under-control rate: high to low</option>
+              </select>
+            </div>
+            <div class="fs-atlas-legend" id="fsAtlasLegend" aria-hidden="true"></div>
+          </div>
+
+          <div class="fs-atlas-map-wrap">
+            <div class="fs-atlas-map" id="fsAtlasMap" role="group" aria-label="Schematic U.S. state tile grid. Select a state to load its Facility board."></div>
+            <p class="fs-atlas-map-note" id="fsAtlasMapNote">Darker tiles have more of the selected measure. The tile grid is schematic, not a geographic map.</p>
+          </div>
+
+          <div class="fs-atlas-summary" id="fsAtlasSummary"></div>
+          <div class="fs-atlas-insights" id="fsAtlasInsights"></div>
+
+          <div class="fs-atlas-table-wrap" tabindex="0" role="region" aria-label="State opportunity table, scrollable">
+            <table class="fs-atlas-table" id="fsAtlasTable">
+              <caption class="sr-only">State opportunity atlas: confinement, half goals, preset outcomes, Backcast, and correctional control by jurisdiction</caption>
+              <thead>
+                <tr>
+                  <th scope="col">State</th>
+                  <th scope="col">Confined</th>
+                  <th scope="col">Rate /100k</th>
+                  <th scope="col">Half goal</th>
+                  <th scope="col">Savings at half goal</th>
+                  <th scope="col">Transform</th>
+                  <th scope="col">Max</th>
+                  <th scope="col">Backcast at half goal</th>
+                  <th scope="col">Under control</th>
+                </tr>
+              </thead>
+              <tbody id="fsAtlasBody"></tbody>
+            </table>
+          </div>
+          <p class="fs-atlas-foot">Sources: PPI, <em>Punishment Beyond Prisons 2026</em> state appendix (confinement, probation, parole, population) and this project's Facility engine (half goal, savings, preset and Backcast results). "Under control" adds confined + probation + parole; PPI's supervision counts are 2021 while confinement reference years vary (2023-2026), so it is a composite, not a single-day count. State boards hold national stay, return-rate, and cost assumptions constant; state-specific dynamics and costs are not modeled.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENTAL MODEL ============ -->
+    <section id="mentalmodel" class="section alt" aria-labelledby="mentalmodel-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">03</span><p class="kicker">The mental model</p></div>
+          <h2 id="mentalmodel-title">How to solve the problem</h2>
+          <p class="section-lede">This dashboard contains a lot of data. This section is how to organize it. One mental model: <strong>prevent entry → reduce harm inside → stop return.</strong> Everything below — levers, priorities, metrics, guardrails, future forces — slots into that frame. Use it to decide what to work on, what to measure, and what to refuse.</p>
+        </header>
+
+        <div class="panel" style="margin-bottom:24px">
+          <div class="panel-head">
+            <h3>The core insight</h3>
+            <p class="panel-sub">Confinement is driven by policy choices and economic conditions, not by crime rates. Crime is near historic lows, yet nearly 2 million people are confined. You cannot AI your way out of a political problem — but AI can make the exits cheaper, faster, and more visible.</p>
+          </div>
+          <div class="core-insight-card">
+            <div class="ci-left">
+              <strong class="ci-big">~2M</strong>
+              <span class="ci-label">people confined on any given day</span>
+            </div>
+            <div class="ci-right">
+              <strong class="ci-big">&lt;7%</strong>
+              <span class="ci-label">of that, AI alone could move even at full reach</span>
+            </div>
+          </div>
+          <p class="chart-note">Policy carries the weight. AI makes it stick.</p>
+        </div>
+
+        <!-- Framework phases -->
+        <div class="panel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>The framework: entry → conditions → return</h3>
+            <p class="panel-sub">Three phases. Each has drivers (why it happens), levers (what to do), and an AI role (what AI can and can't do).</p>
+          </div>
+          <div id="mentalFrameworkGrid" class="framework-grid"></div>
+        </div>
+
+        <!-- Levers -->
+        <div class="panel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>The levers, ranked by impact</h3>
+            <p class="panel-sub">Not all levers are equal. Policy reform carries the most weight; post-labor economics could move the baseline; direct AI levers top out under 7%; scientific progress is uncertain without access.</p>
+          </div>
+          <div id="mentalLeversGrid" class="levers-grid"></div>
+        </div>
+
+        <!-- Priorities -->
+        <div class="panel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Priorities: what to push first</h3>
+            <p class="panel-sub">A ranked list of where to focus energy. Each has a concrete summary.</p>
+          </div>
+          <div id="mentalPrioritiesGrid" class="priority-grid"></div>
+        </div>
+
+        <!-- Metrics -->
+        <div class="panel-grid two" style="margin-top:20px">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Metrics that matter</h3>
+              <p class="panel-sub">What to track, and which direction you want it to move.</p>
+            </div>
+            <div id="mentalMetricsGrid" class="metrics-grid"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Guardrails: what to refuse</h3>
+              <p class="panel-sub">Non-negotiable rules for every AI project in this portfolio.</p>
+            </div>
+            <div id="mentalGuardrailsGrid" class="guardrails-grid"></div>
+          </article>
+        </div>
+
+        <!-- Future forces -->
+        <div class="panel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Future forces: what could change the baseline</h3>
+            <p class="panel-sub">Breakthroughs, economics, science, and surveillance — and whether they help or hurt.</p>
+          </div>
+          <div id="mentalFutureGrid" class="future-grid-inline"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 NUMBERS ============ -->
+    <section id="numbers" class="section alt" aria-labelledby="numbers-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">04</span><p class="kicker">The numbers</p></div>
+          <h2 id="numbers-title">What we’re actually dealing with</h2>
+          <p class="section-lede">The scale, the money, the churn, and the people. Every figure is linked to its source. Hover any bar for detail.</p>
+        </header>
+
+        <div class="panel-grid two">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Where the people are</h3>
+              <p class="panel-sub">Distinct groups inside the confined population. <strong>They overlap and do not add up</strong> to a total — a person can be held pretrial and for a drug offense at once. Read this as “how many people are in each slice,” not a pie chart.</p>
+            </div>
+            <div id="populationChart" class="chart" role="img" aria-label="Bar chart of overlapping confined population groups"></div>
+            <p class="chart-note">Total confined: <strong>nearly 2 million</strong> across 1,566 state prisons, 98 federal prisons, 3,116 local jails, 1,277 juvenile facilities, 220 immigration detention facilities, and 77 tribal jails. <a href="https://www.prisonpolicy.org/reports/pie2026.html" target="_blank" rel="noopener">PPI 2026<span class="sr-only"> (opens in new tab)</span></a></p>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <h3>The money: $445B+ a year</h3>
+              <p class="panel-sub">What the system costs governments and families. Policing is the largest line; immigration enforcement is the fastest-growing. Health care ($15.3B) sits inside corrections spending and is not counted twice.</p>
+            </div>
+            <div id="moneyStack" class="mstack"></div>
+            <div id="moneyChart" class="chart" role="img" aria-label="Bar chart of annual system costs by category"></div>
+            <p class="chart-note">Family-paid fines, fees, bail premiums, commissary, and calls total <strong>$27.7B+</strong>. Public spending on the right to counsel is just <strong>$7.9B</strong>. <a href="https://www.prisonpolicy.org/reports/money2026.html" target="_blank" rel="noopener">PPI, Following the Money 2026<span class="sr-only"> (opens in new tab)</span></a></p>
+          </article>
+        </div>
+
+        <div class="callout-grid" id="moneyCallouts"></div>
+
+        <div class="panel-grid two" style="margin-top:28px">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Recidivism is real — and badly measured</h3>
+              <p class="panel-sub">States usually publish one number, and it is usually rearrest. Rearrest is not conviction, and conviction is not harm. The definition changes the rate dramatically.</p>
+            </div>
+            <div id="recidivismList" class="stat-list"></div>
+            <p class="chart-note">And most states do not publish probation recidivism at all. <a href="https://www.prisonpolicy.org/reports/pie2026.html" target="_blank" rel="noopener">PPI 2026<span class="sr-only"> (opens in new tab)</span></a></p>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>What victims actually want</h3>
+              <p class="panel-sub">From a 2022 survey of victims and survivors of violent crime. “Tough on crime” politics does not match what victims say they prefer.</p>
+            </div>
+            <div id="victimsList" class="victim-grid"></div>
+            <p class="chart-note">Source: PPI, summarizing the 2022 victim survey. <a href="https://www.prisonpolicy.org/reports/pie2026.html" target="_blank" rel="noopener">PPI 2026<span class="sr-only"> (opens in new tab)</span></a></p>
+          </article>
+        </div>
+
+        <div class="panel-grid two" style="margin-top:28px">
+          <article class="panel accent-panel teal">
+            <div class="panel-head">
+              <h3>The one intervention with strong causal evidence</h3>
+              <p class="panel-sub">Correctional education is the most defensible place to put AI inside the system — if teachers stay in charge and evaluation is independent.</p>
+            </div>
+            <div class="big-stat-row">
+              <div><span class="big-stat">43%</span><span class="big-stat-label">lower odds of recidivating</span></div>
+              <div><span class="big-stat">−13 pp</span><span class="big-stat-label">recidivism risk reduction</span></div>
+              <div><span class="big-stat">+13%</span><span class="big-stat-label">higher odds of employment after release</span></div>
+            </div>
+            <p class="panel-text">RAND’s meta-analysis also found computer-assisted instruction produced slightly more reading learning and substantially more math learning in the same instructional time — the part AI tutoring can most plausibly scale. <a href="https://www.rand.org/pubs/research_reports/RR266.html" target="_blank" rel="noopener">RAND RR-266<span class="sr-only"> (opens in new tab)</span></a></p>
+          </article>
+          <article class="panel" id="globalPeersPanel">
+            <div class="panel-head">
+              <h3>Global context: an outlier among rich democracies</h3>
+              <p class="panel-sub">The U.S. rate is far above peers - but not the world's highest. Several lower- and middle-income systems are more overcrowded and more pretrial-heavy. The U.S. problem is distinct: extreme incarceration alongside low crime.</p>
+            </div>
+            <div class="table-scroll">
+              <table class="data-table" id="globalTable">
+                <caption class="sr-only">The United States and 15 rich democracies compared by prison population, rate per 100,000 residents, pretrial share, and occupancy</caption>
+                <thead><tr><th scope="col">System</th><th scope="col" class="num">Prison pop.</th><th scope="col" class="num">Rate /100k</th><th scope="col" class="num">Pretrial</th><th scope="col" class="num">Occupancy</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+            <p class="chart-note" id="globalTableNote">The U.S. rate is compared with the median of 15 rich democracies. Source: <a href="https://www.prisonstudies.org/highest-lowest" target="_blank" rel="noopener">World Prison Brief<span class="sr-only"> (opens in new tab)</span></a>, accessed Dec. 21, 2026. <a class="internal-link" href="#global">Explore all 224 systems in Section 06</a></p>
+          </article>
+        </div>
+
+        <div class="trend-strip">
+          <h3>Four trends that set the baseline</h3>
+          <div id="trendStrip" class="trend-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 SYSTEM ============ -->
+    <section id="system" class="section" aria-labelledby="system-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">05</span><p class="kicker">Why it’s hard</p></div>
+          <h2 id="system-title">Prisons are a wicked problem, not a broken feature</h2>
+          <p class="section-lede">Six reinforcing layers explain why a clever app cannot “fix prisons” — and why the right portfolio attacks information bottlenecks, incentives, and conditions at the same time.</p>
+        </header>
+        <div id="complexityGrid" class="complexity-grid"></div>
+        <div class="implication">
+          <span class="imp-label">Implication</span>
+          <p>The highest-leverage AI is not “prison AI.” It is a portfolio that attacks the places where <strong>information asymmetry</strong> keeps people locked up or locked out — eligibility, records, hearings, reentry, oversight, and budgets — while refusing the uses that make confinement smarter and more permanent.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 GLOBAL ============ -->
+    <section id="global" class="section alt" aria-labelledby="global-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">06</span><p class="kicker">The world at scale</p></div>
+          <h2 id="global-title">Prison populations around the world - and where the U.S. fits</h2>
+          <p class="section-lede" id="wpbLede">The World Prison Brief lists 224 prison systems holding 11,459,514 people. The United States accounts for 16.0% of them with about 4.2% of the implied population, and its rate - 542 per 100,000 - ranks 4th in the table. Explore every system below, or test what the U.S. would look like at another country's rate.</p>
+        </header>
+
+        <article class="panel wpb-glance" aria-labelledby="wpbGlanceTitle">
+          <div class="panel-head">
+            <h3 id="wpbGlanceTitle">World at a glance</h3>
+            <p class="panel-sub">Every figure below is computed in your browser from the 224 rows in the World Prison Brief table. "World" here means the prison systems WPB lists - not every country or territory - and national population is implied from each system's reported prison population and rate.</p>
+          </div>
+          <div class="wpb-stat-grid" id="wpbStatGrid"></div>
+          <p class="chart-note" id="wpbGlanceNote">Source: <a href="https://www.prisonstudies.org/highest-lowest" target="_blank" rel="noopener">World Prison Brief, highest to lowest<span class="sr-only"> (opens in new tab)</span></a>, accessed Dec. 21, 2026. Reference dates, definitions, and estimates vary by system, so totals are a compilation, not a single-day world census.</p>
+        </article>
+
+        <article class="panel wpb-insights-panel" aria-labelledby="wpbInsightsTitle">
+          <div class="panel-head">
+            <h3 id="wpbInsightsTitle">What the table shows</h3>
+            <p class="panel-sub">Six findings computed from the same 224 rows. Select any system in the benchmark or explorer below to check the arithmetic yourself.</p>
+          </div>
+          <div class="wpb-insights" id="wpbInsights"></div>
+        </article>
+
+        <article class="panel wpb-bench" id="wpbBench" aria-labelledby="wpbBenchTitle">
+          <div class="panel-head">
+            <h3 id="wpbBenchTitle">What if the U.S. had another country's rate?</h3>
+            <p class="panel-sub">Pick any system in the table. The calculator scales the U.S. prison population to that system's imprisonment rate, holding the U.S. population constant. It is illustrative arithmetic, not a forecast.</p>
+          </div>
+          <div class="wpb-bench-controls">
+            <div class="wpb-field">
+              <label class="wpb-label" for="wpbBenchSelect">Benchmark system</label>
+              <select class="eval-select wpb-select" id="wpbBenchSelect"></select>
+            </div>
+            <div class="wpb-field">
+              <span class="wpb-label" id="wpbQuickLabel">Quick picks</span>
+              <div class="wpb-quick" id="wpbQuickPicks" role="group" aria-labelledby="wpbQuickLabel"></div>
+            </div>
+          </div>
+          <div class="wpb-bench-out" id="wpbBenchOut" aria-live="polite"></div>
+          <details class="wpb-math" id="wpbBenchMath">
+            <summary>Show the math</summary>
+            <div class="wpb-math-body" id="wpbBenchMathBody"></div>
+          </details>
+          <p class="chart-note" id="wpbBenchNote">Illustrative arithmetic only: it holds the U.S. population constant and swaps one reported rate for another. World Prison Brief rates use differing reference dates, definitions, and estimates, so the result is a comparison, not a forecast or a policy proposal.</p>
+        </article>
+
+        <article class="panel wpb-explorer" id="wpbExplorer" aria-labelledby="wpbExplorerTitle">
+          <div class="panel-head">
+            <h3 id="wpbExplorerTitle">Explore all 224 prison systems</h3>
+            <p class="panel-sub">Search, filter by World Prison Brief region, sort any column, and recolor the bars. Choose "Benchmark" on any row to run that system through the calculator above. System names open World Prison Brief country profiles in a new tab.</p>
+          </div>
+          <div class="wpb-toolbar">
+            <div class="wpb-field wpb-search-field">
+              <label class="wpb-label" for="wpbSearch">Search systems</label>
+              <input class="wpb-input" id="wpbSearch" type="search" placeholder="Country or region, e.g. Norway" autocomplete="off" spellcheck="false">
+            </div>
+            <div class="wpb-field">
+              <label class="wpb-label" for="wpbMetric">Color the bars by</label>
+              <select class="eval-select wpb-select" id="wpbMetric">
+                <option value="rate">Prison rate / 100k</option>
+                <option value="pop">Prison population</option>
+                <option value="pretrial">Pretrial share</option>
+                <option value="occupancy">Occupancy</option>
+                <option value="female">Female share</option>
+              </select>
+            </div>
+            <div class="wpb-field wpb-reset-field">
+              <span class="wpb-label" aria-hidden="true">&nbsp;</span>
+              <button type="button" class="wpb-btn wpb-btn-ghost" id="wpbReset">Reset filters</button>
+            </div>
+          </div>
+          <div class="wpb-chips" id="wpbRegionChips" role="group" aria-label="Filter by World Prison Brief region"></div>
+          <p class="wpb-status" id="wpbStatus" role="status" aria-live="polite"></p>
+          <div class="table-scroll wpb-table-scroll" tabindex="0" role="region" aria-label="World Prison Brief systems table, scrollable">
+            <table class="data-table wpb-table" id="wpbTable">
+              <caption class="sr-only">Prison systems listed by the World Prison Brief, sortable by column</caption>
+              <thead id="wpbHead"></thead>
+              <tbody id="wpbBody"></tbody>
+            </table>
+          </div>
+          <p class="wpb-empty" id="wpbEmpty" hidden>No systems match. Try a different search, or choose All regions.</p>
+          <p class="chart-note" id="wpbSourceNote">Source: World Prison Brief, "Highest to lowest" table, accessed Dec. 21, 2026. Rates are per 100,000 national residents; pretrial, occupancy, and female shares are percentages of the prison population. Reference dates differ by system, and figures marked "est." are WPB estimates. A dash means WPB does not list the value. <a href="https://www.prisonstudies.org/highest-lowest" target="_blank" rel="noopener">World Prison Brief<span class="sr-only"> (opens in new tab)</span></a></p>
+        </article>
+
+        <article class="panel wpb-mental" aria-labelledby="mentalHealthTitle">
+          <div class="panel-head">
+            <h3 id="mentalHealthTitle">Mental health is a driver, not a minor detail</h3>
+            <p class="panel-sub">A large share of incarcerated people have mental health conditions and/or substance use disorders. Prisons have become de facto mental institutions because community care is inaccessible.</p>
+          </div>
+          <div id="mentalHealthGrid" class="stat-list wpb-mental-grid"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ 05 INTERNATIONAL STRATEGIES ============ -->
+    <section id="international" class="section" aria-labelledby="international-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">07</span><p class="kicker">What other countries show</p></div>
+          <h2 id="international-title">International strategies: what works, what backfires</h2>
+          <p class="section-lede">Other countries offer real evidence on what reduces confinement without raising crime — and what makes things worse. The goal is to learn which systems shrink the pipeline, which systems "make more criminals," and where AI genuinely helps versus where it hardens the system.</p>
+        </header>
+
+        <div id="internationalGrid" class="intl-grid"></div>
+
+        <div class="panel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>The honest takeaway</h3>
+            <p class="panel-sub">Countries with low imprisonment (Norway, Germany, Japan) achieve it through policy choices — diversion, short sentences, community supervision, reintegration — not through better AI. Countries with extreme imprisonment (El Salvador, Brazil, Philippines) rely on mass incarceration and surveillance, which overload the system and worsen outcomes. AI can support the humane models (records, tutoring, navigation, oversight) but it cannot substitute for the decision to lock fewer people up.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 ROOT CAUSES ============ -->
+    <section id="rootcauses" class="section alt" aria-labelledby="rootcauses-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">08</span><p class="kicker">Root causes → prevention → recurrence</p></div>
+          <h2 id="rootcauses-title">Why people enter, how to keep them out, how to stop returns</h2>
+          <p class="section-lede">People don't appear in prison like bugs. They are driven in by poverty, untreated illness, unaffordable bail, housing instability, and discrimination. This framework maps the three phases — entry, conditions, return — and where AI can help at each one without overstepping.</p>
+        </header>
+
+        <div id="rootCausesGrid" class="root-grid"></div>
+
+        <div class="panel decision-box" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Where to focus</h3>
+            <p class="panel-sub">The highest-leverage points are at the front end (don't lock people up in the first place) and at release (don't send them back). AI belongs in the middle: clearing records, expanding defense, tutoring, navigating reentry — always with a human verifying.</p>
+          </div>
+          <div class="focus-list">
+            <div class="focus-item"><strong>Prevent entry:</strong> bail reform, diversion, community treatment, housing, living-wage work.</div>
+            <div class="focus-item"><strong>Reduce harm inside:</strong> cut overcrowding, ban solitary, expand education and family contact, refuse surveillance AI.</div>
+            <div class="focus-item"><strong>Stop return:</strong> reentry navigation, record clearance, education, benefits, stable housing, living-wage jobs.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 PREVENTION ============ -->
+    <section id="prevention" class="section" aria-labelledby="prevention-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">09</span><p class="kicker">Prevention — stop crime before it happens</p></div>
+          <h2 id="prevention-title">Stop harm before anyone is locked up</h2>
+          <p class="section-lede">Most of this dossier asks how to shrink the system after people are inside. This section asks the earlier question: how do we stop crime from happening at all? Public health answers with three levels — before risk, when risk shows up, and after harm to stop it repeating. The evidence is strongest for changing conditions: early childhood, home visiting, lead removal, youth jobs, housing, crisis care, and violence interruption. None of it needs to predict who will commit a crime.</p>
+        </header>
+
+        <div class="panel" style="margin-bottom:18px">
+          <div class="panel-head">
+            <h3>What health teaches us about stopping crime</h3>
+            <p class="panel-sub">Health does not wait for a heart attack. It prevents, screens, and treats. Crime prevention follows the same three levels — and the same rule: act on conditions, never label people in advance.</p>
+          </div>
+          <div id="prevLevels" class="prev-level-grid"></div>
+        </div>
+
+        <div class="panel" style="margin-bottom:18px">
+          <div class="panel-head">
+            <h3>Six rules that make prevention work</h3>
+            <p class="panel-sub">These rules separate programs that cut harm from programs that only look busy.</p>
+          </div>
+          <div id="prevPrinciples" class="driver-grid"></div>
+        </div>
+
+        <div class="panel" style="margin-top:18px">
+          <div class="panel-head">
+            <h3>Evidence-ranked prevention strategies</h3>
+            <p class="panel-sub">Read the evidence, the size of the effect, the cost, and what AI can safely do. Filter by prevention level. Effects are from the cited studies; local results will vary.</p>
+          </div>
+          <div class="portfolio-controls" role="group" aria-label="Filter prevention strategies by level">
+            <button type="button" class="filter-btn active" data-prev-filter="all" aria-pressed="true">All <span class="count" id="prevCountAll">0</span></button>
+            <button type="button" class="filter-btn" data-prev-filter="primary" aria-pressed="false">Primary <span class="count" id="prevCountPrimary">0</span></button>
+            <button type="button" class="filter-btn" data-prev-filter="secondary" aria-pressed="false">Secondary <span class="count" id="prevCountSecondary">0</span></button>
+            <button type="button" class="filter-btn" data-prev-filter="tertiary" aria-pressed="false">Tertiary <span class="count" id="prevCountTertiary">0</span></button>
+          </div>
+          <div id="prevStrategyGrid" class="prev-strategy-grid"></div>
+        </div>
+
+        <div class="panel" id="prevPlannerPanel" style="margin-top:18px">
+          <div class="panel-head">
+            <h3>Prevention return planner: compare with prison beds</h3>
+            <p class="panel-sub">Set a yearly budget and move the shares. The tool estimates how many people are reached and the public return range from the cited benefit-cost studies. Returns are long-run, present-value estimates from specific programs — not guarantees or annual savings.</p>
+          </div>
+          <div class="planner-budget">
+            <label class="entry-label" for="prevBudget">Yearly prevention budget</label>
+            <div class="planner-budget-row">
+              <input type="range" id="prevBudget" min="5" max="150" step="5" value="30">
+              <output id="prevBudgetOut" class="planner-budget-out">$30M</output>
+            </div>
+          </div>
+          <div id="prevPlannerRows" class="planner-rows"></div>
+          <div id="prevPlannerOut" class="sim-kpi-grid"></div>
+          <div id="prevPlannerBreakdown" class="planner-breakdown"></div>
+          <p class="chart-note" id="prevPlannerNote">Shared budget is split in proportion to the sliders. Cost per person and benefit-cost ranges come from the cited evaluations and are planning assumptions. A prison bed-year costs about $61,000 (system average used in <a class="internal-link" href="#model">Section 13</a>).</p>
+        </div>
+
+        <div class="panel-grid two" style="margin-top:18px">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>What AI can safely do in prevention</h3>
+              <p class="panel-sub">Help people reach services faster. Keep humans in charge of every decision about a person.</p>
+            </div>
+            <div id="prevAiUses" class="driver-grid"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>What prevention must never become</h3>
+              <p class="panel-sub">Prevention is not an excuse to watch more people or score children. These uses cross the red lines in Section 12.</p>
+            </div>
+            <div id="prevAiLimits" class="driver-grid prev-limits"></div>
+          </article>
+        </div>
+
+        <div class="panel" style="margin-top:18px">
+          <div class="panel-head">
+            <h3>Guardrails for every prevention program</h3>
+            <p class="panel-sub">Write these into the program before the first dollar is spent.</p>
+          </div>
+          <ul id="prevGuardrails" class="prev-guardrails"></ul>
+        </div>
+
+        <div class="panel" style="margin-top:18px">
+          <div class="panel-head">
+            <h3>A five-step prevention playbook</h3>
+            <p class="panel-sub">From picking a level to deciding whether the program worked.</p>
+          </div>
+          <div id="prevPlaybook" class="proposal-grid"></div>
+        </div>
+
+        <p class="chart-note">Evidence cited on each card: Perry Preschool (Heckman et al. 2010), Nurse-Family Partnership (Olds et al.; WSIPP), lead-crime meta-analysis (2022), Chicago and Boston summer jobs (Heller 2014; Modestino 2019), Make-it-Right restorative justice (Shem-Tov et al. 2024), Cure Violence NYC (2026), Safe Streets Baltimore (2023), Portland CVI (2025), Michigan mobile crisis (Swanson et al. 2025), STAR (Science Advances 2022), focused deterrence (Braga 2026), Denver supportive housing (Urban Institute 2021), MOUD (Campbell 2022), hot-spots policing (Braga et al. 2019; 2024). Numbers are illustrative and context-dependent — not forecasts.</p>
+      </div>
+    </section>
+
+    <!-- ============ 09 RESULTS ============ -->
+    <section id="results" class="section" aria-labelledby="results-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">10</span><p class="kicker">Results — what already worked</p></div>
+          <h2 id="results-title">Proof that prevention works</h2>
+          <p class="section-lede">These programs already ran and were measured. Each one shows a real result: fewer arrests, fewer shootings, or fewer people confined. The numbers come from randomized trials or strong quasi-experiments. Local results will vary, and effects are usually smaller at scale than in the first study. None of these programs predicts who will commit a crime.</p>
+        </header>
+
+        <div class="panel" style="margin-bottom:18px">
+          <div class="panel-head">
+            <h3>How to read these results</h3>
+            <p class="panel-sub">Short-term results (arrests during a summer) are easy to measure and easy to oversell. Long-term results (arrests at age 40) are the real test. Look for programs that change conditions, not just programs that watch people.</p>
+          </div>
+          <div id="resultsGrid" class="results-grid"></div>
+        </div>
+
+        <p class="chart-note">Sources and study details are on each card. Effects are from the cited evaluations; they are not forecasts and may not repeat in a different city or decade.</p>
+      </div>
+    </section>
+
+    <!-- ============ 09 EQUITY ============ -->
+    <section id="equity" class="section alt" aria-labelledby="equity-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">11</span><p class="kicker">Equity &amp; disparity</p></div>
+          <h2 id="equity-title">Who gets locked up — and why the gaps matter</h2>
+          <p class="section-lede">Disparities in confinement are one of the clearest signals of where the system treats people differently. These gaps are driven by policing patterns, poverty, bail unaffordability, sentencing laws, and bias — not by any group being inherently more criminal. Understanding them is essential: AI trained on this data can inherit and amplify these gaps, so every project must report disparity before deployment.</p>
+        </header>
+
+        <div class="panel" style="margin-bottom:20px">
+          <div class="panel-head">
+            <h3>How to read this</h3>
+            <p class="panel-sub">The table shows incarceration rates by race/ethnicity. A higher rate does not mean a group commits more crime — it means that group is more likely to be policed, arrested, charged, convicted, and incarcerated for similar behavior. Rearrest data measures policing, not behavior.</p>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="equityTable">
+              <thead><tr><th scope="col">Group</th><th scope="col" class="num">Share of U.S. pop.</th><th scope="col" class="num">Share of prison pop.</th><th scope="col" class="num">Rate /100k</th><th scope="col" class="num">vs. White</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel-grid two" style="margin-top:20px">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Disparity by offense type</h3>
+              <p class="panel-sub">Black and white people use drugs at similar rates, yet imprisonment rates differ sharply — a sign of policing and charging choices, not behavior.</p>
+            </div>
+            <div id="equityOffenseGrid" class="stat-list"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>What drives the gaps</h3>
+              <p class="panel-sub">Five structural drivers explain most of the disparity — each is a place where policy, not identity, is the lever.</p>
+            </div>
+            <div id="equityDriverGrid" class="driver-grid"></div>
+          </article>
+        </div>
+
+        <div class="panel decision-box" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Why religion is not included</h3>
+            <p class="panel-sub">The U.S. criminal-justice system does not systematically collect religion data. Religion-based crime or incarceration statistics are not reliable, and using them would risk religious profiling. Disparity analysis here focuses on race and ethnicity, where data exists and where the system's own records show measurable gaps.</p>
+          </div>
+          <div class="panel-head" style="margin-top:12px">
+            <h3>Why it matters for AI</h3>
+            <p class="panel-sub">Risk-assessment tools trained on arrest and conviction data reproduce the same disparities. Under the EU AI Act, law-enforcement and administration-of-justice AI is high-risk. Every tool in this portfolio must report disparity by race and ethnicity before deployment — and stop if gaps widen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 PORTFOLIO ============ -->
+    <section id="portfolio" class="section alt" aria-labelledby="portfolio-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">12</span><p class="kicker">The AI portfolio</p></div>
+          <h2 id="portfolio-title">What to push, what to pilot, what to refuse</h2>
+          <p class="section-lede">Every card is scored 1–5 on impact (on confinement and harm), feasibility, evidence, and risk. “Risk” means risk of harm or misuse — higher means more caution. Open a card for the full brief.</p>
+        </header>
+
+        <div class="portfolio-controls" role="group" aria-label="Filter initiatives">
+          <button class="filter-btn active" data-filter="all">All <span class="count" id="countAll"></span></button>
+          <button class="filter-btn" data-filter="push"><span class="swatch teal"></span>Push now <span class="count" id="countPush"></span></button>
+          <button class="filter-btn" data-filter="pilot"><span class="swatch amber"></span>Careful pilots <span class="count" id="countPilot"></span></button>
+          <button class="filter-btn" data-filter="red"><span class="swatch red"></span>Red lines <span class="count" id="countRed"></span></button>
+        </div>
+
+        <div class="legend-row">
+          <span class="legend-title">Score key</span>
+          <span><b>Impact</b> potential to reduce confinement &amp; harm</span>
+          <span><b>Feasibility</b> can be started in 12 months with real partners</span>
+          <span><b>Evidence</b> strength of existing causal or empirical support</span>
+          <span><b>Risk</b> potential for surveillance, bias, or rights harm</span>
+        </div>
+
+        <div id="portfolioGrid" class="portfolio-grid"></div>
+      </div>
+    </section>
+
+
+    <!-- ============ PERSON JOURNEY ============ -->
+    <section id="journey" class="section" aria-labelledby="journey-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">C</span><p class="kicker">The human scale</p></div>
+          <h2 id="journey-title">One person's journey</h2>
+          <p class="section-lede">Follow one composite, anonymized person through the system. Toggle the levers and watch the days confined and the odds of return change. The math is the argument.</p>
+        </header>
+
+        <div class="journey-card panel">
+          <div class="journey-person">
+            <strong>Marcus, 34.</strong> Arrested for a low-level drug offense. No prior violent history. Employed. Two children.
+          </div>
+          <div class="journey-stages" id="journeyStages"></div>
+          <div class="journey-levers" id="journeyLevers"></div>
+          <div class="journey-totals">
+            <div class="journey-total">
+              <span class="journey-total-label">Days confined</span>
+              <span class="journey-total-value" id="journeyDays">—</span>
+            </div>
+            <div class="journey-total">
+              <span class="journey-total-label">Chance of return within 3 years</span>
+              <span class="journey-total-value" id="journeyReturn">—</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 IMPACT MODEL ============ -->
+    <section id="model" class="section" aria-labelledby="model-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">13</span><p class="kicker">The live impact model</p></div>
+          <h2 id="model-title">How many people could AI actually keep out of confinement?</h2>
+          <p class="section-lede">A transparent, bottom-up calculator. Start from a preset, then move the sliders to see what has to be true for AI to matter. Everything below is <strong>scenario arithmetic from stated assumptions — not a forecast</strong>, and not a claim of proven causal effects.</p>
+        </header>
+
+        <div class="preset-row" role="group" aria-label="Scenario presets">
+          <span class="preset-label">Start with a scenario</span>
+          <div id="presetButtons" class="preset-buttons"></div>
+        </div>
+
+        <div class="model-layout">
+          <div class="model-controls panel">
+            <div class="control-head">
+              <h3>Your assumptions</h3>
+              <button class="reset-btn" id="resetModel" type="button">Reset to “Reform + AI”</button>
+            </div>
+
+            <div class="slider-block policy-block">
+              <div class="slider-top">
+                <label for="policySlider">Policy &amp; system reform ambition</label>
+                <output id="policyOut" for="policySlider">12%</output>
+              </div>
+              <input type="range" id="policySlider" min="0" max="40" step="1" value="12">
+              <p class="slider-help">Sentencing, parole, diversion, and bail reform <em>beyond</em> the pretrial lever. This is the main driver; AI does not replace it.</p>
+            </div>
+
+            <div id="leverControls"></div>
+
+            <p class="model-disclaimer">The model is additive and non-overlapping by design (conservative and simple): policy reduces the baseline first, then direct AI beds are subtracted. Reach is the share of the annual cohort touched; effect is the reduction in the probability of returning to prison; pretrial is a straight % reduction in the 465,000 people held pretrial.</p>
+          </div>
+
+          <div class="model-results">
+            <div class="result-kpis" id="resultKpis" aria-live="polite"></div>
+
+            <div class="panel scenario-panel">
+              <div class="panel-head">
+                <h3>Confined population under each path</h3>
+                <p class="panel-sub">Bars show people still confined; shorter is better. “Your scenario” is live from your sliders. Reference bars are fixed at central or high assumptions.</p>
+              </div>
+              <div id="scenarioChart" class="chart scenario-chart" role="img" aria-label="Bar chart comparing confined population across scenarios"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h3>What each lever contributes in your scenario</h3>
+                <p class="panel-sub">Beds avoided = people not confined at steady state. Prison levers convert avoided returns per year into beds using the average 2.5-year stay.</p>
+              </div>
+              <div id="leverBreakdown" class="chart"></div>
+              <p class="chart-note" id="modelSavingsNote"></p>
+            </div>
+          </div>
+        </div>
+
+        <article class="panel wf-panel" style="margin-top:24px">
+          <div class="panel-head">
+            <h3>The bridge, drawn to scale</h3>
+            <p class="panel-sub">From today’s confined population to your scenario: policy reform steps down first, then each AI lever in turn. The point is the sizes — the policy step dwarfs the AI steps. Hover any bar for detail.</p>
+          </div>
+          <div id="waterfallChart" class="waterfall"></div>
+          <p class="chart-note" id="waterfallNote"></p>
+        </article>
+
+        <div class="panel-grid two" style="margin-top:24px">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>What has to be true for each lever to work</h3>
+              <p class="panel-sub">The math only holds if these pieces exist. Use this as the build checklist.</p>
+            </div>
+            <div id="leverTable"></div>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Assumptions, sources, and caveats</h3>
+              <p class="panel-sub">Read this before quoting any number from the model.</p>
+            </div>
+            <ul class="notes-list" id="modelNotes"></ul>
+            <div class="caveat-box">
+              <strong>What would make the model wrong.</strong> Effect sizes may be smaller or larger; reach may be blocked by facility rules, device access, or distrust; policy reform may fail politically; and record clearance can raise rearrest risk temporarily if people re-enter the job market with new scrutiny (not modeled). The model also ignores any safety benefits and victim-repair value — and any cost of the AI programs themselves.
+            </div>
+
+            <!-- Venue legend: where each action happens -->
+            <div class="sim-venue-legend">
+              <strong>Where each action happens:</strong>
+              <div class="sim-venue-items">
+                <div class="sim-venue-item"><span class="sim-venue-dot inside"></span><span class="sim-venue-label">Inside facility</span></div>
+                <div class="sim-venue-item"><span class="sim-venue-dot inside-community"></span><span class="sim-venue-label">Inside → Community</span></div>
+                <div class="sim-venue-item"><span class="sim-venue-dot court-community"></span><span class="sim-venue-label">Court → Community</span></div>
+                <div class="sim-venue-item"><span class="sim-venue-dot court-jail"></span><span class="sim-venue-label">Court → Jail</span></div>
+              </div>
+              <p style="margin-top:8px;font-size:0.7rem;color:var(--muted);">Use this to decide who should act: facility staff run inside actions, defenders and courts run court actions, community organizations run community actions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 PREDICTIONS ============ -->
+    <section id="predictions" class="section alt" aria-labelledby="predictions-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">14</span><p class="kicker">Predictions</p></div>
+          <h2 id="predictions-title">What happens next — and what could happen if we push</h2>
+          <p class="section-lede">These are forecasts with confidence labels, not facts. They are written so they can be checked and falsified. The first block describes the trajectory we expect if current incentives continue; the numbers in the second block come from the impact model.</p>
+        </header>
+        <div id="predictionsGrid" class="predictions-grid"></div>
+
+        <div class="civilization">
+          <div class="civ-copy">
+            <p class="kicker light">The civilization test</p>
+            <h3>A civilization is judged by what it does with its best tools.</h3>
+            <p>AI can predict, score, and watch — or it can clear records, teach, translate, navigate reentry, and make power legible. The first use makes confinement cheaper and more permanent. The second makes freedom more likely. <strong>If AI is going to matter for society, the prison population is one of the clearest places to prove it.</strong></p>
+          </div>
+          <div class="civ-metrics">
+            <div class="civ-metric"><span class="civ-num">↓</span><span>Incarceration rate, with crime stable or falling</span></div>
+            <div class="civ-metric"><span class="civ-num">↓</span><span>Victimization and failed reentry</span></div>
+            <div class="civ-metric"><span class="civ-num">↑</span><span>People with records cleared, skills gained, housing and jobs</span></div>
+            <div class="civ-metric"><span class="civ-num">0</span><span>Expansion of carceral surveillance</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 07 ROADMAP ============ -->
+    <section id="roadmap" class="section" aria-labelledby="roadmap-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">15</span><p class="kicker">What it takes to work</p></div>
+          <h2 id="roadmap-title">A 12-month roadmap, starting with the flagship</h2>
+          <p class="section-lede">Start with record clearance unless local law makes it unattractive — it is the fastest, most measurable exit. Everything else is sequenced so that no pilot runs without human review, published errors, and a kill criterion.</p>
+        </header>
+        <div id="roadmapGrid" class="roadmap-grid"></div>
+
+        <div class="requirements">
+          <h3>Six things every project needs before it can work</h3>
+          <div class="req-grid">
+            <div class="req"><span class="req-num">01</span><h4>A real partner with a caseload</h4><p>Legal aid, a public defender, a reentry nonprofit, a county, or an oversight body. Not a hackathon team looking for a problem.</p></div>
+            <div class="req"><span class="req-num">02</span><h4>Rules as open, versioned logic</h4><p>Eligibility or benefit rules encoded line-by-line with citations, owned by the public, updated when laws change. This is the moat and the public good.</p></div>
+            <div class="req"><span class="req-num">03</span><h4>Source-linked output, always</h4><p>Every claim traces to a document or rule. No free-text legal advice. A human verifies before anything consequential happens.</p></div>
+            <div class="req"><span class="req-num">04</span><h4>Pre-registered evaluation</h4><p>Define success in advance: records cleared, pretrial days reduced, returns to prison, learning gains, disparities. Publish null and negative results.</p></div>
+            <div class="req"><span class="req-num">05</span><h4>Privacy &amp; privilege architecture</h4><p>Defense data never reaches prosecutors or vendors; jail data is aggregated; incarcerated people’s data is never used for training, discipline, or enforcement.</p></div>
+            <div class="req"><span class="req-num">06</span><h4>A procurement &amp; legal ask</h4><p>A decarceration test for AI spending, a ban on criminal-risk prediction from personality/biometrics, and mandatory accuracy and disparity reporting.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 FIELD KIT ============ -->
+    <section id="fieldkit" class="section alt" aria-labelledby="fieldkit-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">16</span><p class="kicker">The field kit</p></div>
+          <h2 id="fieldkit-title">You may know someone who works inside. That is the rarest asset in this project.</h2>
+          <p class="section-lede">Insider access is the difference between a dashboard built on assumptions and one built on how the system actually works. The full playbook — interview guides, a data request, an ethics protocol, four pilot menus, and a plain-language one-pager — lives in the companion guides.</p>
+        </header>
+
+        <div class="field-grid">
+          <article class="panel accent-panel teal">
+            <div class="panel-head">
+              <h3>What an insider can unlock</h3>
+            </div>
+            <ul class="check-list" id="fieldUnlock"></ul>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>What to ask for (aggregate only)</h3>
+              <p class="panel-sub">No names, no case files, nothing that could identify a person or endanger the insider.</p>
+            </div>
+            <div id="fieldAsk" class="ask-list"></div>
+          </article>
+        </div>
+
+        <div class="panel-grid two" style="margin-top:24px">
+          <article class="panel accent-panel red">
+            <div class="panel-head">
+              <h3>Do not ask for, or do</h3>
+            </div>
+            <ul class="dont-list" id="fieldDont"></ul>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>Ethics protocol</h3>
+            </div>
+            <ul class="check-list" id="fieldEthics"></ul>
+            <p class="panel-text" style="margin-top:18px">Four pilot menus to bring to that first conversation: <strong>(1)</strong> release-day obstacle walk-through; <strong>(2)</strong> AI tutoring evaluation; <strong>(3)</strong> jail-use data audit; <strong>(4)</strong> grievance and death-review pattern review.</p>
+            <div class="btn-row">
+              <a class="btn btn-primary small" href="docs/03-field-guide.md">Open the field guide</a>
+              <a class="btn btn-ghost small" href="docs/04-insider-one-pager.md">Insider one-pager</a>
+              <a class="btn btn-ghost small" href="docs/02-impact-model.md">Model methodology</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MAKE THE CASE (BRIEF BUILDER) ============ -->
+    <section id="brief" class="section" aria-labelledby="brief-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">D</span><p class="kicker">Take it with you</p></div>
+          <h2 id="brief-title">Make the case: a tailored one-page brief in 10 seconds.</h2>
+          <p class="section-lede">A dossier is useless if it stays on a screen. Pick who you are talking to and what you want to push. This section writes a sourced, print-ready one-pager from the data on this site. Print it, save it as a PDF, copy it as text, or download it as Markdown. Nothing you type leaves your browser.</p>
+        </header>
+
+        <div class="brief-layout">
+          <div class="panel brief-controls" aria-label="Brief settings">
+            <div class="brief-field">
+              <span class="brief-label" id="briefAudLabel">Who is it for?</span>
+              <div class="brief-options" id="briefAudiences" role="group" aria-labelledby="briefAudLabel"></div>
+            </div>
+            <div class="brief-field">
+              <span class="brief-label" id="briefFocusLabel">What do you want to push?</span>
+              <div class="brief-options" id="briefFocuses" role="group" aria-labelledby="briefFocusLabel"></div>
+            </div>
+            <div class="brief-field">
+              <label class="brief-label" for="briefLocal">People confined in your state or county (optional)</label>
+              <input type="text" id="briefLocal" inputmode="numeric" autocomplete="off" placeholder="e.g. 45,000">
+              <p class="brief-help">Leave it empty for national numbers. If you add a local count, the national math is scaled to it in proportion — and labeled that way.</p>
+            </div>
+            <div class="brief-field brief-two">
+              <div>
+                <label class="brief-label" for="briefName">Your name (optional)</label>
+                <input type="text" id="briefName" maxlength="60" autocomplete="name" placeholder="Name">
+              </div>
+              <div>
+                <label class="brief-label" for="briefOrg">Organization (optional)</label>
+                <input type="text" id="briefOrg" maxlength="80" autocomplete="organization" placeholder="Organization">
+              </div>
+            </div>
+            <div class="brief-actions">
+              <button type="button" class="btn btn-primary small" id="briefPrint">Print / save as PDF</button>
+              <button type="button" class="btn btn-ghost small" id="briefCopy">Copy as text</button>
+              <button type="button" class="btn btn-ghost small" id="briefDownload">Download .md</button>
+            </div>
+            <p class="brief-status" id="briefStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <article class="brief-paper" id="briefPaper" aria-live="polite" aria-label="Your generated one-page brief"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10 FUTURE ============ -->
+    <section id="future" class="section alt" aria-labelledby="future-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">17</span><p class="kicker">Beyond the model</p></div>
+          <h2 id="future-title">What could change the numbers — breakthroughs, economics, and the long arc</h2>
+          <p class="section-lede">The impact model is bottom-up and additive. It does not capture macro forces: AI and math breakthroughs that multiply what the levers can do, money abundance and post-labor economics that remove poverty as a driver of confinement, and scientific progress that treats the conditions behind system contact. These are speculative and directional. Section 18 puts scenario ranges on five of them — AI acceleration, post-labor economics, scientific progress, surveillance expansion, and policy reform — in a separate 20-year calculator; they are still outside the steady-state model, but they determine whether the statistics move at all.</p>
+        </header>
+
+        <div class="future-grid" id="futureGrid"></div>
+
+        <div class="panel" style="margin-top:28px">
+          <div class="panel-head">
+            <h3>Reading the direction</h3>
+            <p class="panel-sub">Each factor is labeled by its likely direction on the confined population and the confidence we can place in it. None are in the steady-state impact model; the scenario ranges in Section 18 are illustrative assumptions, not estimates. All are reasons the model's numbers could be wrong in either direction.</p>
+          </div>
+          <div class="direction-legend">
+            <span class="dir-chip dir-down"><span class="dir-mark dir-mark-down" aria-hidden="true"></span>reduces confinement</span>
+            <span class="dir-chip dir-up"><span class="dir-mark dir-mark-up" aria-hidden="true"></span>increases confinement / hardens the system</span>
+            <span class="dir-chip dir-spec">speculative — directional only, no numeric anchor</span>
+            <span class="dir-chip dir-high">high confidence — already observable</span>
+          </div>
+          <p class="chart-note">The honest takeaway: AI breakthroughs and scientific progress can expand what is possible, but the single largest speculative force on the statistics is economic — whether survival, bail, and supervision remain tied to having a job. Money abundance moves the baseline; AI moves the levers.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11 DYNAMIC ============ -->
+    <section id="future-dynamic" class="section alt" aria-labelledby="dynamic-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">18</span><p class="kicker">The future, plainly</p></div>
+          <h2 id="dynamic-title">What actually moves the number — and what to do about it</h2>
+          <p class="section-lede">A decision-support tool, not a forecast. It starts from today's 1.9 million people confined and steps forward 20 years under different mixes of five forces: policy reform, AI acceleration, post-labor economics (money abundance), scientific progress, and surveillance expansion. Set the sliders or load a scenario - every number is scenario arithmetic from stated assumptions, not a guarantee. This is a separate, year-by-year stock-flow calculation from the steady-state impact model in <a class="internal-link" href="#model">Section 13</a>, so the numbers won't match it one-for-one.</p>
+        </header>
+
+        <!-- Two lenses: keep the engines separate and explicit -->
+        <div class="panel two-lenses" id="twoLenses">
+          <div class="panel-head">
+            <h3>Two dynamic lenses - and why they don't match one-for-one</h3>
+            <p class="panel-sub">The dossier has two year-by-year calculators. They answer different questions on purpose; neither silently replaces the other.</p>
+          </div>
+          <div class="two-lenses-grid">
+            <article class="two-lens-card">
+              <span class="two-lens-tag">Section 02 - 10 years</span>
+              <h4>Facility Simulation</h4>
+              <p><strong>Question:</strong> which mix of eight solutions gets 1.9 million confined people down to 950,000 by year 10?</p>
+              <p><strong>How:</strong> adoption sliders for bail, diversion, defense, record clearance, sentencing, AI tutoring, reentry, and post-labor economics. One population stock, 456,000 calibrated annual admissions, a 2.5-year average stay, and 40% of releases returning. Backcast works backward from a target.</p>
+            </article>
+            <article class="two-lens-card">
+              <span class="two-lens-tag">This section - 20 years</span>
+              <h4>Future dynamics</h4>
+              <p><strong>Question:</strong> how do policy, AI acceleration, post-labor economics, scientific progress, and surveillance expansion interact over 20 years?</p>
+              <p><strong>How:</strong> five force sliders plus the AI lever reach and effect settings shared with <a class="internal-link" href="#model">Section 13</a>. Splits today's stock into 1.2 million prison and 700,000 jail (a proxy), uses 472,300 annual admissions with a 30% base return rate, and ramps forces in over 20 years. No target or Backcast.</p>
+            </article>
+          </div>
+          <p class="two-lenses-note"><strong>Why the numbers differ:</strong> different horizons, baselines, and return rates. The Facility board calibrates 456,000 admissions and 40% recidivism so its all-off case holds flat at 1,900,000; this simulator splits prison and jail stock and uses a 30% base return rate with ramping macro forces. Both are deterministic scenario arithmetic from stated assumptions - not forecasts. The steady-state impact model (<a class="internal-link" href="#model">Section 13</a>) is the third, static lens.</p>
+        </div>
+
+        <!-- Plain-language how-it-works -->
+        <div class="panel how-works" style="margin-top:14px">
+          <div class="panel-head">
+            <h3>How to read this</h3>
+            <p class="panel-sub">Three steps: set your assumptions, read the path, check what matters most.</p>
+          </div>
+          <div class="steps-row">
+            <div class="step"><div class="step-num">1</div><div><strong>Set assumptions.</strong> Pick a ready-made scenario or move the five sliders. AI lever reach and effect come from your settings in Section 13; policy reform is shared between the two sections.</div></div>
+            <div class="step"><div class="step-num">2</div><div><strong>Read the path.</strong> The chart starts at today’s 1.9 million and shows the confined population at year 20. Thick solid line = your scenario; dashed lines = the named scenarios. Lower is better. End values are in the legend.</div></div>
+            <div class="step"><div class="step-num">3</div><div><strong>See what matters most.</strong> The ranked bars show how much each force alone moves the 20-year number at strong adoption, compared with doing nothing. That’s where to focus.</div></div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="sim-controls" id="simControls"></div>
+
+        <!-- Main trajectory chart -->
+        <div class="sim-chart-wrap">
+          <div class="panel">
+            <div class="panel-head">
+              <h3>Confined population over 20 years</h3>
+              <p class="panel-sub">Starts at today’s 1.9 million people confined. Thick solid line = your live scenario from the sliders; dashed lines = the named scenarios. Lower = fewer people locked up. End values are listed in the legend.</p>
+            </div>
+            <div id="simChart" class="sim-chart" role="img" aria-label="Line chart of confined population from today to year 20 for your scenario and named scenarios"></div>
+            <div id="simLegend" class="sim-legend"></div>
+          </div>
+        </div>
+
+        <!-- What matters most: ranked bar chart -->
+        <div class="panel" id="forceImpactPanel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>What moves the needle most (ranked)</h3>
+            <p class="panel-sub">Each bar shows how much one force alone changes the confined population after 20 years, at strong adoption, compared with doing nothing. Bars extending left reduce confinement; bars extending right increase it. This is where to focus your energy.</p>
+          </div>
+          <div id="forceImpactChart" class="force-chart"></div>
+          <div id="forceImpactNote" class="chart-note"></div>
+        </div>
+
+        <!-- Progress tracker: effectiveness dashboard -->
+        <div class="panel" id="progressTrackerPanel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Progress tracker: is it working?</h3>
+            <p class="panel-sub">Live effectiveness dashboard — tracks whether your settings are on track to hit the goal, per-lever impact, and year-by-year flow.</p>
+          </div>
+          <div class="sim-progress-grid">
+            <div class="sim-progress-card">
+              <div class="sim-progress-head">
+                <span class="sim-progress-label">Year-20 projection</span>
+                <span class="sim-progress-value" id="projYear20">—</span>
+              </div>
+              <div class="sim-progress-bar-wrap">
+                <div class="sim-progress-bar-track">
+                  <div class="sim-progress-bar-fill" id="projBar" style="width:0%"></div>
+                </div>
+                <span class="sim-progress-note" id="projNote">—</span>
+              </div>
+            </div>
+            <div class="sim-progress-card">
+              <div class="sim-progress-head">
+                <span class="sim-progress-label">On track?</span>
+                <span class="sim-progress-status" id="projStatus">—</span>
+              </div>
+              <div class="sim-progress-detail" id="projDetail">—</div>
+            </div>
+            <div class="sim-progress-card">
+              <div class="sim-progress-head">
+                <span class="sim-progress-label">Net change / yr</span>
+                <span class="sim-progress-value" id="projNet">—</span>
+              </div>
+              <div class="sim-progress-detail" id="projNetNote">Admissions − releases − returns</div>
+            </div>
+            <div class="sim-progress-card">
+              <div class="sim-progress-head">
+                <span class="sim-progress-label">Returns rate</span>
+                <span class="sim-progress-value" id="projReturnRate">—</span>
+              </div>
+              <div class="sim-progress-detail" id="projReturnNote">% of releases coming back</div>
+            </div>
+          </div>
+          <div class="sim-lever-impact" id="projLeverImpact"></div>
+          <div class="sim-progress-note-box" id="projMessage"></div>
+        </div>
+
+        <!-- Proposal priorities -->
+        <div class="panel" id="proposalPanel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Proposal: where to focus first</h3>
+            <p class="panel-sub">A concrete, ranked proposal for what to push, with the metric to watch and what “good” looks like. Use this to set priorities and measure whether things are actually working.</p>
+          </div>
+          <div id="proposalGrid" class="proposal-grid"></div>
+        </div>
+
+        <!-- Decision box -->
+        <div class="panel decision-box" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Your decision at a glance</h3>
+            <p class="panel-sub">A one-line readout of your live scenario and the single most important thing to watch.</p>
+          </div>
+          <div id="decisionReadout" class="decision-readout" aria-live="polite"></div>
+        </div>
+
+        <!-- Plain-language glossary -->
+        <div class="panel" id="glossaryPanel" style="margin-top:20px">
+          <div class="panel-head">
+            <h3>Plain-language glossary</h3>
+            <p class="panel-sub">Words used in this section, explained simply.</p>
+          </div>
+          <div id="glossaryGrid" class="glossary-grid"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ BACK OFFICE TOOL ============ -->
+    <section id="back-office-link" class="section alt" aria-labelledby="back-office-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">19</span><p class="kicker">Back office tool</p></div>
+          <h2 id="back-office-title">Back Office — Adoption Case Builder</h2>
+          <p class="section-lede">Turn the dossier into a budget-ready case for your jurisdiction. Set your baseline, pick the levers you can fund, and see the people freed, the money avoided, and the cost. Then print a one-page decision memo. The back office also holds the <strong>weekly facility tracker</strong> for running the plan after the money is approved.</p>
+        </header>
+        <div class="panel" style="margin-top:24px;text-align:center">
+          <a href="back-office.html" class="btn btn-primary" style="display:inline-flex;align-items:center;gap:10px;padding:16px 32px;font-size:1.1rem;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></svg> Open the back office</a>
+        </div>
+        <p class="chart-note" style="margin-top:16px">The back office is a standalone page. It uses the same model, levers, evidence, and red lines as this dossier. It also holds the weekly facility tracker: four facility types, daily entries, and a 7-day check against the target. Every number comes from the model or from you. It is scenario arithmetic, not a forecast.</p>
+      </div>
+    </section>
+
+    <!-- ============ 09 SOURCES ============ -->
+    <section id="sources" class="section" aria-labelledby="sources-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div class="sec-index"><span class="sec-num" aria-hidden="true">20</span><p class="kicker">Sources &amp; documents</p></div>
+          <h2 id="sources-title">Everything is traceable</h2>
+          <p class="section-lede">Data current as of December 21, 2026. The dashboard, brief, model methodology, field guide, and one-pager live in the same project folder and share one data file.</p>
+        </header>
+        <div class="sources-layout">
+          <ol id="sourcesList" class="sources-list"></ol>
+          <aside class="docs-card">
+            <h3>Project files</h3>
+            <ul>
+              <li><a href="docs/01-executive-brief.md">01 — Executive brief</a><span>Two pages for people who will not open a dashboard.</span></li>
+              <li><a href="docs/02-impact-model.md">02 — Impact model methodology</a><span>Every formula, assumption, and sensitivity.</span></li>
+              <li><a href="docs/03-field-guide.md">03 — Insider field guide</a><span>Interview guides, data request, ethics, pilot menus.</span></li>
+              <li><a href="docs/04-insider-one-pager.md">04 — Insider one-pager</a><span>Plain-language leave-behind for the first conversation.</span></li>
+              <li><a href="exports/Prison-Break-Dashboard.pdf">Printable PDF edition</a><span>Dashboard, brief, model, field guide, and one-pager in exports/.</span></li>
+              <li><a href="prisons-ai-strategy.md">Long-form background analysis</a><span>The original full strategy brief.</span></li>
+              <li><a href="README.md">README</a><span>How to open, edit, host, and cite this project.</span></li>
+            </ul>
+          </aside>
+        </div>
+        <p class="closing-note">Built as a public-interest strategy dossier. Corrections, additions, and local data are welcome — edit <span class="mono">assets/data.js</span> and every section updates. Model outputs are illustrative scenario arithmetic, not forecasts. Nothing here is legal advice.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-brand">Prison Break</p>
+        <p>AI &amp; decarceration strategy dossier · v1.2 · December 21, 2026</p>
+      </div>
+      <p class="footer-note">AI won’t empty the prisons by itself. It could unlock the doors.</p>
+    </div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/model.js"></script>
+  <script type="module" src="assets/site-main.js"></script>
+</body>
+</html>

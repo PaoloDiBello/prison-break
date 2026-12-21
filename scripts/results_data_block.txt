@@ -1,0 +1,242 @@
+  /* ---------- Real-world results: programs that already worked ---------- */
+
+  results: {
+    intro: "These programs already ran and were measured. Each one shows a real result: fewer arrests, fewer shootings, or fewer people confined. The numbers come from randomized trials or strong quasi-experiments. Local results will vary, and effects are usually smaller at scale than in the first study.",
+    caseStudies: [
+      {
+        id: "perry",
+        title: "Perry Preschool",
+        place: "Ypsilanti, Michigan",
+        program: "Intensive two-year preschool with home visits for children in high-risk families",
+        category: "Early childhood",
+        headline: "44% lower odds of arrest by age 40",
+        numbers: [
+          { value: "−44%", label: "odds of arrest by age 40" },
+          { value: "−33%", label: "odds of incarceration by age 40" },
+          { value: "$7–$12", label: "public return per $1 invested" }
+        ],
+        detail: "The program group had 32% arrested for a violent crime by age 40 vs. 48% of the control group. Benefits also included higher earnings and less welfare use. Long payback: 15–40 years.",
+        source: "Heckman et al. (2010), NBER; Schweinhart et al., HighScope Perry Preschool",
+        url: "https://jenni.uchicago.edu/papers/Heckman_Moon_etal_2010_NBER_wp16180.pdf"
+      },
+      {
+        id: "nfp",
+        title: "Nurse-Family Partnership",
+        place: "Elmira, New York",
+        program: "Nurse home visits to first-time mothers from pregnancy through age 2",
+        category: "Home visiting",
+        headline: "59% fewer arrests at age 15",
+        numbers: [
+          { value: "−59%", label: "arrests at age 15" },
+          { value: "−90%", label: "adjudications as PINS at age 15" },
+          { value: "$5.70", label: "return per $1 (Washington State Institute)" }
+        ],
+        detail: "Effects were largest for children of low-income, unmarried mothers. Follow-ups showed fewer convictions and less substance use into adulthood.",
+        source: "Olds et al. (1998); Washington State Institute for Public Policy benefit-cost",
+        url: "https://www.nursefamilypartnership.org/about/proven-results/"
+      },
+      {
+        id: "chicago-jobs",
+        title: "One Summer Chicago Plus (OSC+)",
+        place: "Chicago, Illinois",
+        program: "Eight-week summer jobs with mentoring and cognitive behavioral therapy for at-risk youth",
+        category: "Youth jobs",
+        headline: "43% fewer violent-crime arrests over 16 months",
+        numbers: [
+          { value: "−43%", label: "violent-crime arrests over 16 months" },
+          { value: "−35%", label: "violent-crime arrests (J-PAL replication)" },
+          { value: "$3,000", label: "cost per youth (approx.)" }
+        ],
+        detail: "In a randomized trial of 1,634 disadvantaged high-school youth, assignment to the program cut violent crime by 43% (3.95 fewer violent-crime arrests per 100 youth). Most of the decline came after the 8-week job ended.",
+        source: "Heller (2014), Science; J-PAL 'Stopping Bullets'",
+        url: "https://www.science.org/doi/10.1126/science.1257809"
+      },
+      {
+        id: "boston-jobs",
+        title: "Boston Summer Youth Employment Program",
+        place: "Boston, Massachusetts",
+        program: "Seven-week summer jobs for city youth",
+        category: "Youth jobs",
+        headline: "35% fewer violent-crime arraignments",
+        numbers: [
+          { value: "−35%", label: "violent-crime arraignments over 17 months" },
+          { value: "−29%", label: "property-crime arraignments over 17 months" }
+        ],
+        detail: "Embedded randomized trial. Effects were driven by a small share of youth with prior justice contact, which suggests targeting, not universal enrollment.",
+        source: "Modestino (2019), Journal of Policy Analysis and Management",
+        url: "https://onlinelibrary.wiley.com/doi/10.1002/pam.22138"
+      },
+      {
+        id: "nyc-jobs",
+        title: "New York City Summer Youth Employment Program",
+        place: "New York City",
+        program: "Lottery-assigned summer jobs for youth",
+        category: "Youth jobs",
+        headline: "17% fewer arrests during the program summer",
+        numbers: [
+          { value: "−17%", label: "arrests during the program summer" },
+          { value: "−23%", label: "felony arrests during the program summer" },
+          { value: "−10%", label: "chance of serving prison time by 2013" }
+        ],
+        detail: "Effects were concentrated among the 3% of youth with prior arrests. The program also cut convictions during the summer by 31%.",
+        source: "Kessler (2022), Journal of Policy Analysis and Management",
+        url: "https://onlinelibrary.wiley.com/doi/full/10.1002/pam.22393"
+      },
+      {
+        id: "bam",
+        title: "Becoming a Man (BAM)",
+        place: "Chicago, Illinois",
+        program: "School-based cognitive behavioral therapy groups for at-risk young men",
+        category: "Cognitive skills",
+        headline: "45–50% fewer violent-crime arrests during the program",
+        numbers: [
+          { value: "−28% to −35%", label: "total arrests during the program" },
+          { value: "−45% to −50%", label: "violent-crime arrests during the program" },
+          { value: "+12 to +19 pp", label: "high-school graduation rate" }
+        ],
+        detail: "Two randomized studies. Arrest effects did not persist after the program ended, but graduation gains did. Cheap per participant relative to incarceration.",
+        source: "Heller et al. (2017), Quarterly Journal of Economics / PMC",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5810151/"
+      },
+      {
+        id: "cure-nyc",
+        title: "Cure Violence (NYC)",
+        place: "New York City",
+        program: "Community violence interruption with credible messengers",
+        category: "Violence interruption",
+        headline: "14% fewer shootings; $2.45B net social surplus",
+        numbers: [
+          { value: "−14%", label: "shootings in treated precincts" },
+          { value: "1,296", label: "shootings avoided, 2012–2023" },
+          { value: "6.5 : 1", label: "benefit-cost ratio" }
+        ],
+        detail: "Difference-in-differences and event-study models using NYPD data 2006–2023. Reductions were immediate and persistent. Each shooting avoided is valued at roughly $1.9M in social cost.",
+        source: "Journal of Urban Health (2026); NYC Council Data Team",
+        url: "https://link.springer.com/article/10.1007/s11524-026-01169-w"
+      },
+      {
+        id: "oakland-ceasefire",
+        title: "Oakland Ceasefire",
+        place: "Oakland, California",
+        program: "Focused deterrence with life coaching and community outreach",
+        category: "Focused deterrence",
+        headline: "50% fewer homicides and shootings, 2012–2019",
+        numbers: [
+          { value: "−50%", label: "homicides and shootings citywide" },
+          { value: "−43%", label: "gang-involved shootings" },
+          { value: "−34%", label: "homicides and shootings in 2024" }
+        ],
+        detail: "Northeastern University quasi-experimental evaluation. Produced the longest sustained homicide decline in the city in 50 years. Results varied by neighborhood and implementation quality.",
+        source: "City of Oakland / Northeastern evaluation; Oakland CPSC 2025",
+        url: "https://www.oaklandca.gov/files/assets/city/v/1/violence-prevention/cpsc-audit-update-2025.pdf"
+      },
+      {
+        id: "detroit-ceasefire",
+        title: "Detroit Ceasefire",
+        place: "Detroit, Michigan",
+        program: "Focused deterrence for high-risk youth and young adults",
+        category: "Focused deterrence",
+        headline: "13–14% fewer fatal and non-fatal shootings",
+        numbers: [
+          { value: "−13% to −14%", label: "fatal and non-fatal shootings" },
+          { value: "−22%", label: "shootings for ages 15–24" }
+        ],
+        detail: "Synthetic control design comparing Ceasefire precincts with matched parts of the city. Clients had 23% fewer overall arrests and 23% fewer violent arrests than a matched comparison group.",
+        source: "Michigan State University, final report (2018)",
+        url: "https://edge.sitecorecloud.io/michigansta4a14-msu70a4-prod718c-8cd0/media/project/msu/criminaljustice/docs/mjsc/mjsc-detceasefire-finalreport-dec2018.pdf"
+      },
+      {
+        id: "focused-deterrence-meta",
+        title: "Focused deterrence (meta-analysis)",
+        place: "U.S. and international",
+        program: "Targeted notification, services, and consequences for high-risk groups",
+        category: "Focused deterrence",
+        headline: "23% crime reduction across studies",
+        numbers: [
+          { value: "−23%", label: "crime reduction (all studies)" },
+          { value: "−16%", label: "crime reduction (RCTs only)" },
+          { value: "−35%", label: "arrests by organized crime groups (UK RCT)" }
+        ],
+        detail: "Systematic review of RCTs and quasi-experiments (Braga 2026). Largest effects for gang and group gun violence. Community outcomes were generally positive.",
+        source: "Braga et al. (2026), Criminology & Public Policy",
+        url: "https://onlinelibrary.wiley.com/doi/full/10.1111/1745-9133.70012"
+      },
+      {
+        id: "star",
+        title: "STAR mobile crisis response",
+        place: "Denver, Colorado",
+        program: "Civilian health-first responders instead of police for mental health crises",
+        category: "Crisis response",
+        headline: "34% fewer targeted crimes; no effect on serious crime",
+        numbers: [
+          { value: "−34%", label: "targeted crimes (trespassing, disorder, resisting)" },
+          { value: "0", label: "detectable effect on serious crimes" }
+        ],
+        detail: "The reduction reflects that health responders report fewer people as offenders, plus spillover benefits. The program did not increase serious crime.",
+        source: "Dee & Pyne (2022), Science Advances",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9176742/"
+      },
+      {
+        id: "pj-hotspots",
+        title: "Procedural justice training at hot spots",
+        place: "Multiple U.S. cities",
+        program: "Police training in fair, respectful treatment at high-crime hot spots",
+        category: "Policing reform",
+        headline: "14% fewer crime incidents at hot spots",
+        numbers: [
+          { value: "−14%", label: "crime incidents in treated hot spots" },
+          { value: "−60%", label: "arrests by trained officers" }
+        ],
+        detail: "Multicity randomized trial. Residents felt less harassed and saw less unnecessary force. Lower arrests did not mean higher crime.",
+        source: "Weisburd et al. (2022), PNAS",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9168920/"
+      },
+      {
+        id: "make-it-right",
+        title: "Make-it-Right restorative justice",
+        place: "New Orleans, Louisiana",
+        program: "Restorative justice for youth charged with felony-level offenses",
+        category: "Restorative justice",
+        headline: "27% lower rearrest over two years",
+        numbers: [
+          { value: "−27%", label: "rearrest over 2 years" }
+        ],
+        detail: "Randomized trial. Victims also reported higher satisfaction. Effects were larger when the process was completed with fidelity and victim participation.",
+        source: "Shem-Tov, Raphael & Skog (2024), NBER",
+        url: "https://www.nber.org/papers/w32311"
+      },
+      {
+        id: "denver-housing",
+        title: "Denver supportive housing",
+        place: "Denver, Colorado",
+        program: "Housing plus services for people experiencing chronic homelessness and justice involvement",
+        category: "Housing",
+        headline: "88% housing retention; fewer jail days",
+        numbers: [
+          { value: "88%", label: "retained housing at 12 months" },
+          { value: "−40%", label: "jail days vs. comparison group" }
+        ],
+        detail: "Randomized controlled trial. Stable housing reduced emergency and justice contacts. Cost offsets were large but not full.",
+        source: "Urban Institute (2021), Denver Supportive Housing Social Impact Bond",
+        url: "https://www.urban.org/research/publication/evaluation-denver-supportive-housing-social-impact-bond"
+      },
+      {
+        id: "lead",
+        title: "Lead hazard removal",
+        place: "U.S. cities",
+        program: "Removing lead paint and pipes from homes and water systems",
+        category: "Environmental",
+        headline: "Strong link between childhood lead and later violent crime",
+        numbers: [
+          { value: "1.2%", label: "more violent crime per 1 mcg/dL higher blood lead (meta-analysis)" }
+        ],
+        detail: "Lead exposure in early childhood is one of the best-documented upstream drivers of later offending. Cleanup is slow and expensive but pays back across health, education, and crime.",
+        source: "Lead-crime meta-analysis (2022); Lanphear et al.",
+        url: "https://pubmed.ncbi.nlm.nih.gov/35396056/"
+      }
+    ]
+  },
+
+  /* ---------- Equity and disparity analysis ---------- */
+
+  equity: {

@@ -1,0 +1,31 @@
+name: Verify model and site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify model math and data anchors
+        run: node scripts/verify-model.mjs
+
+      - name: Audit static site integrity
+        run: node scripts/audit.mjs
+
+      - name: Browser smoke check (Facility Simulation end to end)
+        run: node scripts/browser-smoke.mjs

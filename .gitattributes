@@ -1,0 +1,10 @@
+# Normalise text files to LF in the repository and in working copies
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pdf binary
+*.ico binary

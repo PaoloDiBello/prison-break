@@ -1,0 +1,14 @@
+# Freebuff Desktop project metadata (local only)
+.freebuff/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Local dependencies, if someone adds a tool later
+node_modules/
+npm-debug.log*

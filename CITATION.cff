@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dossier, its model, or its tools, please cite the release as below."
+type: software
+title: "Prison Break: How AI Can Actually Shrink the Prison Population"
+abstract: >-
+  A sourced, offline-capable strategy dossier on how AI can shrink the U.S. prison
+  population. Includes the Facility Simulation (a 10-year stock-flow board with
+  Backcast, for the national board and scaled boards for all 50 states and D.C.),
+  a 50-state opportunity atlas, a 224-system World Prison Brief explorer, a static
+  bottom-up impact model, a 20-year future simulator, a one-page brief builder,
+  a back-office case builder and weekly tracker, an insider field guide, and
+  printable PDF editions. All model
+  outputs are illustrative scenario arithmetic from stated assumptions, not forecasts,
+  and nothing here is legal advice.
+version: "1.2.0"
+date-released: "2026-12-21"
+license: MIT
+authors:
+  - name: "Prison Break contributors"
+keywords:
+  - mass incarceration
+  - decarceration
+  - artificial intelligence
+  - criminal justice reform
+  - scenario model
+  - recidivism
+  - correctional education
+  - open data
