@@ -25,15 +25,13 @@ No build step. No dependencies. No trackers. No network calls. Serve the folder 
 
 > The working question: *Can AI help us get to a society with fewer prisoners and fewer prisons, where people are behaving well — and if so, what should we push on the AI front?*
 
-I started this project because that question gets two loud answers, and neither one is useful. One side promises that AI will fix the prison system. The other side says AI will only make prisons stronger. I wanted a third answer: a sourced one that puts a number on what AI can and cannot do.
+A friend told me he does not care if AI makes big discoveries, even a cure for cancer, as long as it does not actively help with other problems in society. The number of people in prison is one of those problems. That comment stayed with me.
 
-Three gaps made me build it:
+I disagree with the idea that AI should stay out of this problem. I also disagree with the idea that AI alone will fix it. AI alone cannot cut the prison population. But a proper plan could work, and AI can help make that plan.
 
-- **No one put a ceiling on AI.** Most "AI for good" lists stop at a list of ideas. They do not say how many people the direct AI tools could actually free. So this project starts bottom-up from the levers that exist and counts them. The answer — under 7% — is smaller than the hype and more useful than opinion.
-- **The argument needed to be playable, not only readable.** A static paper lets you nod or disagree. A board lets you argue with the math: drag the sliders, pick a target, see which policy step does the heavy lifting, and export the result with every assumption attached.
-- **The view from inside a prison was missing.** People who work in a prison see the bottlenecks, the paperwork, and the exits that fail every day. Too little of that knowledge reaches the public debate. This project treats an insider who works in a prison as its rarest asset, used safely: ground truth about the system, never names, case files, or surveillance.
+So I started this project to test one thing: **can AI models make a proper plan to cut the prison population?** My answer so far is: not on their own. The models I have used can count, sort data, and draft text. But they cannot hold a real plan together by themselves. They miss the hard parts: policy, budgets, order of steps, and the limits of the evidence.
 
-The test I set for everything is one question: **does it open an exit, or does it build a better cell?** That test sets what the project pushes (record clearance, education, reentry, public defense), what it pilots with care, and what it refuses outright (risk prediction, surveillance, autonomous liberty decisions).
+That gap is why the project looks like this. The plan is public and sourced. Every number can be checked. You can change the assumptions and see what happens. And the project draws a hard line: AI can open exits from the system, but it must not build better cells — no risk scores, no surveillance, no decisions about a person's liberty. The test is one question: **does it open an exit, or does it build a better cell?**
 
 ---
 
